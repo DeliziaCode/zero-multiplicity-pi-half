@@ -1,0 +1,7 @@
+right U454/Ub_table: max 6.883 at (20, 20) ; min 0.538 ; entries > 1: 27 of 400
+   largest ratios: [(6.883, (20, 20)), (6.425, (19, 19)), (5.965, (18, 18)), (5.408, (17, 17)), (4.922, (16, 16)), (4.462, (15, 15))]
+m= 1 first-order: printed 2.484, own Th with tables 2.482, with 454 entries 2.426 ; c r'_m 2.635 -> 2.577
+m= 2 first-order: printed 7.524, own Th with tables 7.519, with 454 entries 7.286 ; c r'_m 8.133 -> 7.894
+m= 3 first-order: printed 13.764, own Th with tables 13.751, with 454 entries 13.194 ; c r'_m 15.154 -> 14.585
+m=10 first-order: printed 74.262, own Th with tables 74.140, with 454 entries 65.594 ; c r'_m 92.596 -> 83.929
+m=20 first-order: printed 134.233, own Th with tables 133.899, with 454 entries 161.229 ; c r'_m 247.013 -> 274.008

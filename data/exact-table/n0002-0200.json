@@ -1,0 +1,3023 @@
+[
+{
+"n": 2,
+"cstar": 1,
+"tests": {
+"2": [
+"infeasible-certified",
+Infinity
+],
+"1": [
+"feasible-certified"
+]
+},
+"c0": 1,
+"margin_cstar": 0.9999999999999998
+},
+{
+"n": 3,
+"cstar": 1,
+"tests": {
+"2": [
+"infeasible-certified",
+2.0
+],
+"1": [
+"feasible-certified"
+]
+},
+"c0": 1,
+"margin_cstar": 1.4999999999999996
+},
+{
+"n": 4,
+"cstar": 2,
+"tests": {
+"3": [
+"infeasible-certified",
+3.0
+],
+"2": [
+"feasible-certified"
+]
+},
+"c0": 2,
+"margin_cstar": 0.9999999999999998
+},
+{
+"n": 5,
+"cstar": 2,
+"tests": {
+"3": [
+"infeasible-certified",
+2.0
+],
+"2": [
+"feasible-certified"
+]
+},
+"c0": 2,
+"margin_cstar": 1.2499999999999998
+},
+{
+"n": 6,
+"cstar": 2,
+"tests": {
+"3": [
+"infeasible-certified",
+1.2499999999999998
+],
+"2": [
+"feasible-certified"
+]
+},
+"c0": 2,
+"margin_cstar": 1.4999999999999996
+},
+{
+"n": 7,
+"cstar": 3,
+"tests": {
+"4": [
+"infeasible-certified",
+2.2857142857142856
+],
+"3": [
+"feasible-certified"
+]
+},
+"c0": 3,
+"margin_cstar": 1.0251262658470837
+},
+{
+"n": 8,
+"cstar": 3,
+"tests": {
+"4": [
+"infeasible-certified",
+1.6666666666666665
+],
+"3": [
+"feasible-certified"
+]
+},
+"c0": 3,
+"margin_cstar": 1.17157287525381
+},
+{
+"n": 9,
+"cstar": 3,
+"tests": {
+"4": [
+"infeasible-certified",
+1.3043478260869565
+],
+"3": [
+"feasible-certified"
+]
+},
+"c0": 3,
+"margin_cstar": 1.3180194846605362
+},
+{
+"n": 10,
+"cstar": 3,
+"tests": {
+"4": [
+"infeasible-certified",
+1.1249999999999998
+],
+"3": [
+"feasible-certified"
+]
+},
+"c0": 3,
+"margin_cstar": 1.4644660940672625
+},
+{
+"n": 11,
+"cstar": 4,
+"tests": {
+"5": [
+"infeasible-certified",
+1.7391304347826082
+],
+"4": [
+"feasible-certified"
+]
+},
+"c0": 4,
+"margin_cstar": 1.050406530937789
+},
+{
+"n": 12,
+"cstar": 4,
+"tests": {
+"5": [
+"infeasible-certified",
+1.4193548387096773
+],
+"4": [
+"feasible-certified"
+]
+},
+"c0": 4,
+"margin_cstar": 1.1458980337503153
+},
+{
+"n": 13,
+"cstar": 4,
+"tests": {
+"5": [
+"infeasible-certified",
+1.2857142857142854
+],
+"4": [
+"feasible-certified"
+]
+},
+"c0": 4,
+"margin_cstar": 1.2413895365628416
+},
+{
+"n": 14,
+"cstar": 4,
+"tests": {
+"5": [
+"infeasible-certified",
+1.1403508771929822
+],
+"4": [
+"feasible-certified"
+]
+},
+"c0": 4,
+"margin_cstar": 1.3368810393753678
+},
+{
+"n": 15,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.631419939577037
+],
+"5": [
+"infeasible-certified",
+1.0266666666666664
+],
+"4": [
+"feasible-certified"
+]
+},
+"c0": 4,
+"margin_cstar": 1.00480947161671
+},
+{
+"n": 16,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.4550898203592797
+],
+"5": [
+"feasible-certified"
+]
+},
+"c0": 5,
+"margin_cstar": 1.0717967697244906
+},
+{
+"n": 17,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.343283582089551
+],
+"5": [
+"feasible-certified"
+]
+},
+"c0": 5,
+"margin_cstar": 1.1387840678322712
+},
+{
+"n": 18,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.2249999999999974
+],
+"5": [
+"feasible-certified"
+]
+},
+"c0": 5,
+"margin_cstar": 1.205771365940052
+},
+{
+"n": 19,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.1368110236220466
+],
+"5": [
+"feasible-certified"
+]
+},
+"c0": 5,
+"margin_cstar": 1.2727586640478326
+},
+{
+"n": 20,
+"cstar": 5,
+"tests": {
+"6": [
+"infeasible-certified",
+1.0423991726990676
+],
+"5": [
+"feasible-certified"
+]
+},
+"c0": 5,
+"margin_cstar": 1.3397459621556131
+},
+{
+"n": 21,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.4395161290322573
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.039826887024599
+},
+{
+"n": 22,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.338878102534501
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.0893424530733895
+},
+{
+"n": 23,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.2586750788643521
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.13885801912218
+},
+{
+"n": 24,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.1816513761467864
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.1883735851709705
+},
+{
+"n": 25,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.1094339622641476
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.237889151219761
+},
+{
+"n": 26,
+"cstar": 6,
+"tests": {
+"7": [
+"infeasible-certified",
+1.032236696842567
+],
+"6": [
+"feasible-certified"
+]
+},
+"c0": 6,
+"margin_cstar": 1.2874047172685512
+},
+{
+"n": 27,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.3922858680232817
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.0276263110976287
+},
+{
+"n": 28,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.3208255159474636
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.0656865448419852
+},
+{
+"n": 29,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.2556366625974689
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.103746778586342
+},
+{
+"n": 30,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.198127156234597
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.1418070123306985
+},
+{
+"n": 31,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.134405536278666
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.1798672460750552
+},
+{
+"n": 32,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.0742514970059547
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.2179274798194117
+},
+{
+"n": 33,
+"cstar": 7,
+"tests": {
+"8": [
+"infeasible-certified",
+1.0261442590072336
+],
+"7": [
+"feasible-certified"
+]
+},
+"c0": 7,
+"margin_cstar": 1.2559877135637683
+},
+{
+"n": 34,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.343748382086459
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.0252254466395574
+},
+{
+"n": 35,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.29309254137669
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.0553791362466032
+},
+{
+"n": 36,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.2420584138623516
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.085532825853649
+},
+{
+"n": 37,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.1906889889262773
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.1156865154606947
+},
+{
+"n": 38,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.1376720776747022
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.1458402050677405
+},
+{
+"n": 39,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.0930944752261413
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.1759938946747863
+},
+{
+"n": 40,
+"cstar": 8,
+"tests": {
+"9": [
+"infeasible-certified",
+1.0497573038961099
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.206147584281832
+},
+{
+"n": 41,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.3468586470518744
+],
+"9": [
+"infeasible-certified",
+1.0101353152776227
+],
+"8": [
+"feasible-certified"
+]
+},
+"c0": 8,
+"margin_cstar": 1.0033414159493517
+},
+{
+"n": 42,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.303626883784409
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.027813157801775
+},
+{
+"n": 43,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.261945589332382
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.0522848996541982
+},
+{
+"n": 44,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.2151682289349148
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.0767566415066214
+},
+{
+"n": 45,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.1740086834386991
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.1012283833590446
+},
+{
+"n": 46,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.1322594741489298
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.1257001252114678
+},
+{
+"n": 47,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.0956205885226746
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.150171867063891
+},
+{
+"n": 48,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.0604066336065499
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.1746436089163144
+},
+{
+"n": 49,
+"cstar": 9,
+"tests": {
+"10": [
+"infeasible-certified",
+1.026299238029132
+],
+"9": [
+"feasible-certified"
+]
+},
+"c0": 9,
+"margin_cstar": 1.1991153507687375
+},
+{
+"n": 50,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.3003768225840673
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.0126756596375652
+},
+{
+"n": 51,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.2614873290083022
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.0329291728303165
+},
+{
+"n": 52,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.223987826332258
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.053182686023068
+},
+{
+"n": 53,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.189648880819485
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.0734361992158192
+},
+{
+"n": 54,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.1518720542572234
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.0936897124085705
+},
+{
+"n": 55,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.121597156517127
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.1139432256013218
+},
+{
+"n": 56,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.0898516408511936
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.134196738794073
+},
+{
+"n": 57,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.061834975399038
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.1544502519868245
+},
+{
+"n": 58,
+"cstar": 10,
+"tests": {
+"11": [
+"infeasible-certified",
+1.0330814480639603
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.1747037651795758
+},
+{
+"n": 59,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.284496595007969
+],
+"11": [
+"infeasible-certified",
+1.0034879734169537
+],
+"10": [
+"feasible-certified"
+]
+},
+"c0": 10,
+"margin_cstar": 1.0051881244724852
+},
+{
+"n": 60,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.2533576545753484
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.022225211327951
+},
+{
+"n": 61,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.2223546878609075
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.039262298183417
+},
+{
+"n": 62,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.1909708003032333
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.0562993850388827
+},
+{
+"n": 63,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.1606355409636002
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.0733364718943486
+},
+{
+"n": 64,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.1329606292317178
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.0903735587498145
+},
+{
+"n": 65,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.1063551484610656
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.1074106456052804
+},
+{
+"n": 66,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.0819309359407756
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.1244477324607463
+},
+{
+"n": 67,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.0576189215753453
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.141484819316212
+},
+{
+"n": 68,
+"cstar": 11,
+"tests": {
+"12": [
+"infeasible-certified",
+1.0308429620312023
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.1585219061716778
+},
+{
+"n": 69,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.2665723504342168
+],
+"12": [
+"infeasible-certified",
+1.0062382858101482
+],
+"11": [
+"feasible-certified"
+]
+},
+"c0": 11,
+"margin_cstar": 1.002507298801205
+},
+{
+"n": 70,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.2391480102187309
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.017036390088179
+},
+{
+"n": 71,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.2128693546073361
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.031565481375153
+},
+{
+"n": 72,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.1850683416266024
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.046094572662127
+},
+{
+"n": 73,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.159841890780549
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.060623663949101
+},
+{
+"n": 74,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.1348015667831302
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.075152755236075
+},
+{
+"n": 75,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.1141299882183633
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.089681846523049
+},
+{
+"n": 76,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.0926008345802323
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.1042109378100229
+},
+{
+"n": 77,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.0700421063184002
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.1187400290969969
+},
+{
+"n": 78,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.047853623251176
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.1332691203839709
+},
+{
+"n": 79,
+"cstar": 12,
+"tests": {
+"13": [
+"infeasible-certified",
+1.0261956646969463
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.1477982116709449
+},
+{
+"n": 80,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.2455220460374927
+],
+"13": [
+"infeasible-certified",
+1.0038958564519285
+],
+"12": [
+"feasible-certified"
+]
+},
+"c0": 12,
+"margin_cstar": 1.0028835127270557
+},
+{
+"n": 81,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.22198145645923
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.015419556636144
+},
+{
+"n": 82,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.1986923270331042
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.027955600545232
+},
+{
+"n": 83,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.1742089744100288
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.0404916444543202
+},
+{
+"n": 84,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.1526731666941388
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.0530276883634084
+},
+{
+"n": 85,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.1339876530072928
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.0655637322724967
+},
+{
+"n": 86,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.1152722956344638
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.078099776181585
+},
+{
+"n": 87,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.0950835784251276
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.090635820090673
+},
+{
+"n": 88,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.0759987301505702
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.1031718639997612
+},
+{
+"n": 89,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.0566020797520568
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.1157079079088494
+},
+{
+"n": 90,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.037025449337382
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.1282439518179377
+},
+{
+"n": 91,
+"cstar": 13,
+"tests": {
+"14": [
+"infeasible-certified",
+1.0181024554241913
+],
+"13": [
+"feasible-certified"
+]
+},
+"c0": 13,
+"margin_cstar": 1.1407799957270257
+},
+{
+"n": 92,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.2233879594059525
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0052103662449403
+},
+{
+"n": 93,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.2022991554813738
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0161365658780375
+},
+{
+"n": 94,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.1798711354267901
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0270627655111348
+},
+{
+"n": 95,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.162335799539382
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.037988965144232
+},
+{
+"n": 96,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.1454323953467618
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0489151647773292
+},
+{
+"n": 97,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.1279785124769435
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0598413644104263
+},
+{
+"n": 98,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.1111310452359504
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0707675640435235
+},
+{
+"n": 99,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0937169154643895
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0816937636766206
+},
+{
+"n": 100,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0765064353042162
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.0926199633097178
+},
+{
+"n": 101,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0596313146636511
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.103546162942815
+},
+{
+"n": 102,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0417867750936776
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.114472362575912
+},
+{
+"n": 103,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0253493504563023
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.1253985622090092
+},
+{
+"n": 104,
+"cstar": 14,
+"tests": {
+"15": [
+"infeasible-certified",
+1.0088729715856688
+],
+"14": [
+"feasible-certified"
+]
+},
+"c0": 14,
+"margin_cstar": 1.1363247618421066
+},
+{
+"n": 105,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.1989239047181153
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0087727788304015
+},
+{
+"n": 106,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.181416884780514
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0183801386287863
+},
+{
+"n": 107,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.165512215458452
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.027987498427171
+},
+{
+"n": 108,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.1500350560262655
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0375948582255559
+},
+{
+"n": 109,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.1353514818083577
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0472022180239406
+},
+{
+"n": 110,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.119309264851607
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0568095778223254
+},
+{
+"n": 111,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.104362403135718
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0664169376207102
+},
+{
+"n": 112,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0889746975957526
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.076024297419095
+},
+{
+"n": 113,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0737475287785967
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0856316572174798
+},
+{
+"n": 114,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0583284108657094
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.0952390170158646
+},
+{
+"n": 115,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0425220206308359
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.1048463768142494
+},
+{
+"n": 116,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0281186927813455
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.114453736612634
+},
+{
+"n": 117,
+"cstar": 15,
+"tests": {
+"16": [
+"infeasible-certified",
+1.0142515156939196
+],
+"15": [
+"feasible-certified"
+]
+},
+"c0": 15,
+"margin_cstar": 1.1240610964110187
+},
+{
+"n": 118,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1926048434495848
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0045871186497948
+},
+{
+"n": 119,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1780466890813739
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.013100568807844
+},
+{
+"n": 120,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1644374424393222
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.021614018965893
+},
+{
+"n": 121,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1507507844381168
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0301274691239422
+},
+{
+"n": 122,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1370150352293729
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0386409192819912
+},
+{
+"n": 123,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1230404894376833
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0471543694400405
+},
+{
+"n": 124,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.1092322144938895
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0556678195980895
+},
+{
+"n": 125,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.095950367338021
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0641812697561386
+},
+{
+"n": 126,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.082036137050039
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.0726947199141876
+},
+{
+"n": 127,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.0679984197188737
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.081208170072237
+},
+{
+"n": 128,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.0533855509835803
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.089721620230286
+},
+{
+"n": 129,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.0410268160351102
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.098235070388335
+},
+{
+"n": 130,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.028298207803629
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.1067485205463843
+},
+{
+"n": 131,
+"cstar": 16,
+"tests": {
+"17": [
+"infeasible-certified",
+1.015364510373887
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.1152619707044333
+},
+{
+"n": 132,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.1849459439130596
+],
+"17": [
+"infeasible-certified",
+1.0023323081887912
+],
+"16": [
+"feasible-certified"
+]
+},
+"c0": 16,
+"margin_cstar": 1.002688301194268
+},
+{
+"n": 133,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.1725727779710031
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.010284424688164
+},
+{
+"n": 134,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.160532532084996
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0178805481820599
+},
+{
+"n": 135,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.14775895557956
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0254766716759558
+},
+{
+"n": 136,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.1351993585596305
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0330727951698517
+},
+{
+"n": 137,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.1227584748815989
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0406689186637477
+},
+{
+"n": 138,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.1108330863386124
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0482650421576438
+},
+{
+"n": 139,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0985775805720055
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0558611656515398
+},
+{
+"n": 140,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0856067636777311
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0634572891454357
+},
+{
+"n": 141,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0727253563300905
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0710534126393316
+},
+{
+"n": 142,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0603496630052835
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0786495361332276
+},
+{
+"n": 143,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0487826050611548
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0862456596271235
+},
+{
+"n": 144,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0373038006842756
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0938417831210194
+},
+{
+"n": 145,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.0258480549102549
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.1014379066149156
+},
+{
+"n": 146,
+"cstar": 17,
+"tests": {
+"18": [
+"infeasible-certified",
+1.013866474671837
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.1090340301088115
+},
+{
+"n": 147,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1764363262625184
+],
+"18": [
+"infeasible-certified",
+1.0023062936269447
+],
+"17": [
+"feasible-certified"
+]
+},
+"c0": 17,
+"margin_cstar": 1.0024441998999056
+},
+{
+"n": 148,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1653295672233843
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0092635481985444
+},
+{
+"n": 149,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1538183477768704
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0160828964971833
+},
+{
+"n": 150,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1419556219391152
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.022902244795822
+},
+{
+"n": 151,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1314081708788981
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0297215930944608
+},
+{
+"n": 152,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1203828123374784
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0365409413930997
+},
+{
+"n": 153,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.1090839076364465
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0433602896917384
+},
+{
+"n": 154,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0973534274221088
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0501796379903774
+},
+{
+"n": 155,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0860090799178086
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0569989862890161
+},
+{
+"n": 156,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.074315555262806
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0638183345876548
+},
+{
+"n": 157,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0633638916399482
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0706376828862938
+},
+{
+"n": 158,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0530939473109566
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0774570311849325
+},
+{
+"n": 159,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0425292615493287
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0842763794835713
+},
+{
+"n": 160,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0319544395255509
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0910957277822102
+},
+{
+"n": 161,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0213714284800661
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.097915076080849
+},
+{
+"n": 162,
+"cstar": 18,
+"tests": {
+"19": [
+"infeasible-certified",
+1.0107640269525562
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.1047344243794879
+},
+{
+"n": 163,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1664687325793146
+],
+"19": [
+"infeasible-certified",
+1.0001825360019745
+],
+"18": [
+"feasible-certified"
+]
+},
+"c0": 18,
+"margin_cstar": 1.0034002414962753
+},
+{
+"n": 164,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1554968086628672
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0095560711987064
+},
+{
+"n": 165,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1458192122366297
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0157119009011375
+},
+{
+"n": 166,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.135924202360237
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0218677306035686
+},
+{
+"n": 167,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1255275489122445
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0280235603059997
+},
+{
+"n": 168,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1153336064417803
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0341793900084308
+},
+{
+"n": 169,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.1049278084195036
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0403352197108622
+},
+{
+"n": 170,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0942388169699757
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0464910494132933
+},
+{
+"n": 171,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0839140315330886
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0526468791157244
+},
+{
+"n": 172,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.073305968296003
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0588027088181555
+},
+{
+"n": 173,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0639198468721252
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0649585385205866
+},
+{
+"n": 174,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0545972947720916
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0711143682230178
+},
+{
+"n": 175,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0446810949375012
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0772701979254489
+},
+{
+"n": 176,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0352237796076265
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.08342602762788
+},
+{
+"n": 177,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0256762873049066
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.089581857330311
+},
+{
+"n": 178,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0160936097592448
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.0957376870327422
+},
+{
+"n": 179,
+"cstar": 19,
+"tests": {
+"20": [
+"infeasible-certified",
+1.0060703609399058
+],
+"19": [
+"feasible-certified"
+]
+},
+"c0": 19,
+"margin_cstar": 1.1018935167351733
+},
+{
+"n": 180,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.1554836225158585
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.005225639738431
+},
+{
+"n": 181,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.1462991413848505
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0108102266258667
+},
+{
+"n": 182,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.137062489322556
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0163948135133023
+},
+{
+"n": 183,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.1278083203302087
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.021979400400738
+},
+{
+"n": 184,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.118149563870415
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0275639872881739
+},
+{
+"n": 185,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.1086547730382585
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0331485741756095
+},
+{
+"n": 186,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0991171543682423
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0387331610630453
+},
+{
+"n": 187,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0894428473450393
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.044317747950481
+},
+{
+"n": 188,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0797916667900762
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0499023348379166
+},
+{
+"n": 189,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0711886686245833
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0554869217253524
+},
+{
+"n": 190,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.062539698392247
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0610715086127882
+},
+{
+"n": 191,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0535271018591066
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.066656095500224
+},
+{
+"n": 192,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0448520605899063
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0722406823876596
+},
+{
+"n": 193,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0363651556376097
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0778252692750954
+},
+{
+"n": 194,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0274261977623755
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0834098561625312
+},
+{
+"n": 195,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0182420597311863
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0889944430499667
+},
+{
+"n": 196,
+"cstar": 20,
+"tests": {
+"21": [
+"infeasible-certified",
+1.0090860240284343
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0945790299374025
+},
+{
+"n": 197,
+"cstar": 21,
+"tests": {
+"22": [
+"infeasible-certified",
+1.1531414264245488
+],
+"21": [
+"infeasible-certified",
+1.0003823469083977
+],
+"20": [
+"feasible-certified"
+]
+},
+"c0": 20,
+"margin_cstar": 1.0025879747281259
+},
+{
+"n": 198,
+"cstar": 21,
+"tests": {
+"22": [
+"infeasible-certified",
+1.14448308429631
+],
+"21": [
+"feasible-certified"
+]
+},
+"c0": 21,
+"margin_cstar": 1.0076772537876595
+},
+{
+"n": 199,
+"cstar": 21,
+"tests": {
+"22": [
+"infeasible-certified",
+1.1360297305488285
+],
+"21": [
+"feasible-certified"
+]
+},
+"c0": 21,
+"margin_cstar": 1.012766532847193
+},
+{
+"n": 200,
+"cstar": 21,
+"tests": {
+"22": [
+"infeasible-certified",
+1.1273280515605875
+],
+"21": [
+"feasible-certified"
+]
+},
+"c0": 21,
+"margin_cstar": 1.0178558119067267
+}
+]

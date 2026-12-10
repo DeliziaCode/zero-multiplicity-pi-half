@@ -1,0 +1,25 @@
+(b) end region: SEq = 0.16431089, p=1 share of the weighted end sum = 0.125242, factor (26/15 on p>=2, 1.8007 on p=1) = 1.741770 (old Lambda_f 1.33731); /1998 not /2000
+    F'_3 (c-free, before 23^{5/4}): j=1 1.5049e-06 -> 2.6238e-06 ; j=20 8.2102e-05 -> 1.4315e-04 (new includes the factor; old was multiplied by Lambda_f in the LFP)
+(c) right rows: c r'_m  earlier (rsub454) -> new ; sliver old -> new ; centring bound per m
+    m= 1  c r'_m 2.5769 -> 2.5806   F^sl 1.59e-04 -> 0.00347   c|cen| <= 0.00008
+    m= 2  c r'_m 7.8942 -> 7.9080   F^sl 6.34e-04 -> 0.01388   c|cen| <= 0.00033
+    m= 3  c r'_m 14.5846 -> 14.6148   F^sl 1.43e-03 -> 0.03122   c|cen| <= 0.00075
+    m= 4  c r'_m 22.2344 -> 22.2878   F^sl 2.54e-03 -> 0.05552   c|cen| <= 0.00133
+    m= 5  c r'_m 30.6826 -> 30.7657   F^sl 3.96e-03 -> 0.08675   c|cen| <= 0.00208
+    m= 6  c r'_m 39.8641 -> 39.9837   F^sl 5.71e-03 -> 0.12494   c|cen| <= 0.00300
+    m= 7  c r'_m 49.7646 -> 49.9273   F^sl 7.77e-03 -> 0.17009   c|cen| <= 0.00408
+    m= 8  c r'_m 60.3878 -> 60.6004   F^sl 1.01e-02 -> 0.22221   c|cen| <= 0.00533
+    m= 9  c r'_m 71.7683 -> 72.0372   F^sl 1.28e-02 -> 0.28130   c|cen| <= 0.00675
+    m=10  c r'_m 83.9289 -> 84.2608   F^sl 1.59e-02 -> 0.34738   c|cen| <= 0.00833
+    m=11  c r'_m 96.9357 -> 97.3373   F^sl 1.92e-02 -> 0.42045   c|cen| <= 0.01008
+    m=12  c r'_m 110.9838 -> 111.4619   F^sl 2.28e-02 -> 0.50054   c|cen| <= 0.01200
+    m=13  c r'_m 126.6067 -> 127.1680   F^sl 2.68e-02 -> 0.58764   c|cen| <= 0.01409
+    m=14  c r'_m 143.5359 -> 144.1870   F^sl 3.11e-02 -> 0.68178   c|cen| <= 0.01634
+    m=15  c r'_m 162.0560 -> 162.8036   F^sl 3.57e-02 -> 0.78298   c|cen| <= 0.01876
+    m=16  c r'_m 181.7113 -> 182.5624   F^sl 4.06e-02 -> 0.89125   c|cen| <= 0.02135
+    m=17  c r'_m 203.1469 -> 204.1081   F^sl 4.59e-02 -> 1.00660   c|cen| <= 0.02410
+    m=18  c r'_m 226.8000 -> 227.8781   F^sl 5.14e-02 -> 1.12906   c|cen| <= 0.02702
+    m=19  c r'_m 250.9087 -> 252.1104   F^sl 5.73e-02 -> 1.25865   c|cen| <= 0.03011
+    m=20  c r'_m 274.0084 -> 275.3407   F^sl 6.35e-02 -> 1.39539   c|cen| <= 0.03337
+    max_m centring bound = 0.03337 -> constant used 0.034 (earlier version: 0.032)
+inputs data/inputs.json, renvR ../layer-right-rows/output/layer_right-2000-200-5000-16.txt; written output/lfp-inputs.json

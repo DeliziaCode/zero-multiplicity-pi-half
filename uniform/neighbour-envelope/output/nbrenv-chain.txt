@@ -1,0 +1,19 @@
+# neighbour envelope, part B; prec 128 bits
+(0) n >= 1/sin^2(pi u/2) >= 1/sin^2(pi/4000) >= 1621139.271 >= 1.62e6: True
+(a) X<=4.973: kappa_0 <= X u^2/2 <= 0.0000006216251 ; <= 6.2e-7: False ; <= 6.22e-7: True
+(a) X<=4.97214: kappa_0 <= X u^2/2 <= 0.0000006215176 ; <= 6.2e-7: False ; <= 6.22e-7: True
+(a) X u^2/2 <= 6.2e-7 for all u <= 1/2000 needs X <= 4.959999
+(b) max csc^2(psi/2) = 1/cos^2((a_max+eta)/2) in [1.0000292273, 1.0000292274] ; <= 1.00001: False ; <= 1.00003: True
+(b) even with eta=0: 1/cos^2(a_max/2) = 1/(1-26/1.62e6) >= 1.0000160496 ; <= 1.00001: False
+(b->ii) kappa_1 = kappa_0 * max csc^2 <= 6.2e-7 * 1.0000292274 <= 0.0000006200182 ; <= 6.3e-7: True
+(b->ii) kappa_1 = kappa_0 * max csc^2 <= 6.2163e-7 * 1.0000292274 <= 0.0000006216482 ; <= 6.3e-7: True
+(c) v/n <= 1.6e-5: a/(2 sqrt(v/n)) = asin(y)/y <= 1.000002666686 ; <= 1+2.7e-6: True ; lower side asin(y) >= y (standard)
+(c) v/n <= 26/1.62e6: a/(2 sqrt(v/n)) = asin(y)/y <= 1.000002674917 ; <= 1+2.7e-6: True ; lower side asin(y) >= y (standard)
+(c) v <= q+1 <= 25, n >= 1.62e6: v/n <= 0.0000154321 <= 1.6e-5: True
+(d) sqrt(1+sin^2(pi u/2)) <= 1.000000308426 ; <= 1+3.1e-7: True
+(d) (pi u/2)/sin(pi u/2) <= 1.000000102809 ; <= 1+1.1e-7: True
+(e) lower: Psi >= N a >= 2N sqrt(v)/sqrt(n) >= 2N sqrt(v) / [(1+3.1e-7)(1+1.1e-7) 2(N+1)/pi] = pi (N/(N+1)) sqrt(v) * L,  L = 1/((1+3.1e-7)(1+1.1e-7)) >= 0.999999580000 ; >= 1-5e-7: True
+(e) and N/(N+1) >= 1999/2000 for N >= 1999, so Psi >= pi (1999/2000)(1-5e-7) sqrt v = pi (1-eps) sqrt v
+(e) upper: Psi <= (N+2 kappa_1) a <= (N+2 kappa_1) 2 sqrt(v) sin(pi u/2) (1+2.7e-6) <= ((N+2kappa_1)/(N+1)) pi sqrt(v) (1+2.7e-6) <= pi sqrt(v) (1+2.7e-6) since 2 kappa_1 <= 1.26e-6 < 1 ; 1+2.7e-6 <= 1+1e-5: True
+(e) (uses 1/sqrt(n) <= sin(pi u/2) from n >= 1/sin^2(pi u/2), and sin(pi u/2) <= pi u/2 = pi/(2(N+1)))
+# done B

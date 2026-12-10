@@ -1,0 +1,15 @@
+float c=99999 (interval 0): entries outside=[], N^-1 inside=True, float rowsums1-4=[0.03331, 0.0315, 0.03345, 0.06597] <= [0.03998, 0.03469, 0.03523, 0.0686], rows5-20 max float 0.31809 <= 0.32967
+float c=9999 (interval 4): entries outside=[], N^-1 inside=True, float rowsums1-4=[0.0326, 0.0309, 0.03285, 0.06492] <= [0.03993, 0.03468, 0.0352, 0.06856], rows5-20 max float 0.31501 <= 0.32956
+float c=9999 (interval 5): entries outside=[], N^-1 inside=True, float rowsums1-4=[0.0326, 0.0309, 0.03285, 0.06492] <= [0.03921, 0.03404, 0.03456, 0.06743], rows5-20 max float 0.31501 <= 0.32572
+float c=999 (interval 49): entries outside=[], N^-1 inside=True, float rowsums1-4=[0.02603, 0.02527, 0.02714, 0.05486] <= [0.03525, 0.03001, 0.0297, 0.05869], rows5-20 max float 0.28835 <= 0.30132
+intervals 50 problems 0
+certified |N^-1| entrywise upper bounds (max over intervals):
+   [2.01248, 0.54204, 0.0827, 0.02383]
+   [0.99468, 0.8176, 0.11498, 0.02941]
+   [0.21393, 0.10783, 1.0248, 0.04915]
+   [0.16102, 0.07577, 0.11399, 1.02899]
+claimed:  [[3.02,1.27,.28,.09],[1.37,1.39,.20,.06],[.33,.28,1.04,.06],[.25,.20,.13,1.03]]
+certified row sums M' rows 1-4: [0.03998, 0.03469, 0.03524, 0.0686]  claimed 0.0962 0.0685 0.0493 0.0847
+threshold quantity rows 1-4 (rowsum + sum_j |Ninv_ij| B_j) < 1 : [0.04715, 0.04082, 0.04046, 0.07591]
+certified max row sum rows 5-20: 0.32967 at (interval,row) (0, 7)  claimed 0.3989; needed < 0.82341
+containment problems {999: [1, 0], 9999: [2, 0], 99999: [1, 0]}

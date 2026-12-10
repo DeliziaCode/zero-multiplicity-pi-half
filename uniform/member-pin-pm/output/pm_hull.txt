@@ -1,0 +1,13 @@
+V1 box [29.8499, 36.4301] V2 box [-27.4101, -12.3899]
+X0 [4.9348022005, 4.9348022006] Y0 [11.0239240982, 11.0239240983]
+X   [4.93480219, 4.97123221]  claimed [4.93052115, 4.97213494]
+Y   [10.99651409, 11.02392411]  claimed [10.9914185, 11.0363922]
+e   [1.73205080, 1.73555747]  claimed [1.73203973, 1.7355679]
+b   [1.73204998, 1.73205229]  claimed [1.73204688, 1.73205491]
+nu2 [0.405284733, 0.405286074]  claimed [0.405283567, 0.40528632]
+claimed box contains mine: X True
+claimed box contains mine: Y True
+claimed box contains mine: e True
+claimed box contains mine: b True
+claimed box contains mine: nu2 True
+(X-X0)/u in [29.8499, 36.4301]  (Y-Y0)/u in [-27.4101, -12.3899]  claimed [28.77,37.33], [-32.51,-7.57]

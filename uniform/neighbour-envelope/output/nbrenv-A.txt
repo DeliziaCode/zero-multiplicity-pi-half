@@ -1,0 +1,26 @@
+# neighbour envelope, part A; prec 128 bits; pieces [4000, 16000]
+# eps in [0.000500499749, 0.000500499751]; a_max in [0.008012357600, 0.008012357601]; sinc(a_max) in [0.999989300388, 0.999989300389]
+# A_q: crude = min(1, sup|sin(z-hull)|/inf z) per piece; refined = crude except sinc(inf z) where z-hull <= pi; low = rigorous LOWER bound of A_q (sigma(v) >= sinc(pi sqrt v))
+K=4000 q= 0  A_q <= crude 0.406217269  refined 0.405815422  | A_q >= 0.404213474  | 6dp up: crude 0.406218 refined 0.405816 | claim 0.406632 >= best: True
+K=4000 q= 3  A_q <= crude 0.068152437  refined 0.068152437  | A_q >= 0.067638886  | 6dp up: crude 0.068153 refined 0.068153 | claim 0.068152 >= best: False
+K=4000 q= 8  A_q <= crude 0.029229916  refined 0.029229916  | A_q >= 0.028724187  | 6dp up: crude 0.029230 refined 0.029230 | claim 0.029230 >= best: True
+K=4000 q=15  A_q <= crude 0.016419620  refined 0.016419620  | A_q >= 0.015916299  | 6dp up: crude 0.016420 refined 0.016420 | claim 0.016420 >= best: True
+K=4000 q=24  A_q <= crude 0.010619496  refined 0.010619496  | A_q >= 0.010117240  | 6dp up: crude 0.010620 refined 0.010620 | claim 0.010619 >= best: False
+K=16000 q= 0  A_q <= crude 0.405886526  refined 0.405721714  | A_q >= 0.404973654  | 6dp up: crude 0.405887 refined 0.405722 | claim 0.406632 >= best: True
+K=16000 q= 3  A_q <= crude 0.068139597  refined 0.068139597  | A_q >= 0.067651736  | 6dp up: crude 0.068140 refined 0.068140 | claim 0.068152 >= best: True
+K=16000 q= 8  A_q <= crude 0.029224504  refined 0.029224504  | A_q >= 0.028729602  | 6dp up: crude 0.029225 refined 0.029225 | claim 0.029230 >= best: True
+K=16000 q=15  A_q <= crude 0.016416628  refined 0.016416628  | A_q >= 0.015919292  | 6dp up: crude 0.016417 refined 0.016417 | claim 0.016420 >= best: True
+K=16000 q=24  A_q <= crude 0.010617596  refined 0.010617596  | A_q >= 0.010119141  | 6dp up: crude 0.010618 refined 0.010618 | claim 0.010619 >= best: True
+
+# C_p = Cfac(q) * A_q (upper), q = p^2-1, A_q = best rigorous upper bound above
+f=1.004624  p=1 q= 0  factor <= 2.013858236  C_p <= 0.817066014 (6dp up 0.817067)  | from claimed A: C <= 0.818899202 (6dp up 0.818900) | claim 0.818899: >= ours True, >= from-claimed-A False
+f=1.004624  p=2 q= 3  factor <= 2.027689679  C_p <= 0.138165956 (6dp up 0.138166)  | from claimed A: C <= 0.138191107 (6dp up 0.138192) | claim 0.138192: >= ours True, >= from-claimed-A True
+f=1.004624  p=3 q= 8  factor <= 2.051169180  C_p <= 0.059944402 (6dp up 0.059945)  | from claimed A: C <= 0.059955676 (6dp up 0.059956) | claim 0.059956: >= ours True, >= from-claimed-A True
+f=1.004624  p=4 q=15  factor <= 2.084969049  C_p <= 0.034228161 (6dp up 0.034229)  | from claimed A: C <= 0.034235192 (6dp up 0.034236) | claim 0.034234: >= ours True, >= from-claimed-A False
+f=1.004624  p=5 q=24  factor <= 2.130098249  C_p <= 0.022616523 (6dp up 0.022617)  | from claimed A: C <= 0.022619514 (6dp up 0.022620) | claim 0.022621: >= ours True, >= from-claimed-A True
+f=1.0046243 p=1 q= 0  factor <= 2.013858837  C_p <= 0.817066258 (6dp up 0.817067)  | from claimed A: C <= 0.818899447 (6dp up 0.818900) | claim 0.818899: >= ours True, >= from-claimed-A False
+f=1.0046243 p=2 q= 3  factor <= 2.027690285  C_p <= 0.138165998 (6dp up 0.138166)  | from claimed A: C <= 0.138191149 (6dp up 0.138192) | claim 0.138192: >= ours True, >= from-claimed-A True
+f=1.0046243 p=3 q= 8  factor <= 2.051169793  C_p <= 0.059944420 (6dp up 0.059945)  | from claimed A: C <= 0.059955694 (6dp up 0.059956) | claim 0.059956: >= ours True, >= from-claimed-A True
+f=1.0046243 p=4 q=15  factor <= 2.084969672  C_p <= 0.034228172 (6dp up 0.034229)  | from claimed A: C <= 0.034235202 (6dp up 0.034236) | claim 0.034234: >= ours True, >= from-claimed-A False
+f=1.0046243 p=5 q=24  factor <= 2.130098885  C_p <= 0.022616530 (6dp up 0.022617)  | from claimed A: C <= 0.022619521 (6dp up 0.022620) | claim 0.022621: >= ours True, >= from-claimed-A True
+# done A

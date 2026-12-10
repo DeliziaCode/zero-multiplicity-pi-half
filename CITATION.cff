@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or these certificates, please cite them as below."
+title: "zero-multiplicity-pi-half: programs and certificates for the order of a zero at 1 of polynomials with constant term 1 and coefficients bounded by 1"
+authors:
+  - family-names: Werby
+    given-names: Timothy
+    orcid: "https://orcid.org/0009-0007-6424-8303"
+version: "1.0"
+license: Apache-2.0
+repository-code: "https://github.com/DeliziaCode/zero-multiplicity-pi-half"
+keywords:
+  - zeros of polynomials
+  - multiplicity of zeros
+  - interval arithmetic
+  - computer-assisted proof

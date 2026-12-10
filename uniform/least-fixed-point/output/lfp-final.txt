@@ -1,0 +1,16 @@
+inputs: ../centring/output/cent454.json ../right-residuals/output/rsub454.json ../layer-left-rows/output/layer_left-2000-450-16.txt
+LFP: Lambda_f = 1.0287*1.3 = 1.33731  q_mid = 3.026624  sigma0 = 0.2279 + 0.0065 + 0.0228 = 0.2572 ; right centring 0.034 ; iterations 63
+EXACT post-fixed-point check F(xbar) <= xbar: True  (smallest relative slack over the 37 coordinates 3.20e-10)
+X_far <= 4.37877 ; wall c b_k <= [2.0032, 1.7055, 1.5833, 2.7471] vs rooms [7.0066, 17.63, 19.2969, 30.2295] ; margin row 1 = 0.7141
+wall check c b_k < room_k (k=1..4): True
+s_j (j=5..20) <= [24.58, 31.65, 39.15, 47.28, 56.14, 65.84, 76.38, 87.87, 100.37, 113.22, 127.71, 143.29, 160.25, 178.53, 198.34, 219.04]
+max s_j/j^{5/4} = 5.1788 (j=20) ; max t_m/m^{5/4} = 4.1919 (m=20) ; X_far = 4.37877
+LUMP L1 (exact): max(max s, max w) = 219.036 <= X_far 23^{5/4} = 220.553 : True, margin 0.69 %
+LUMP L2 (exact): max t_m/m^{5/4} = 4.1919 <= X_far = 4.3788 : True, margin 4.27 %
+t_m (m=1..20) <= [4.084, 9.881, 15.588, 21.311, 26.997, 32.891, 39.081, 45.613, 52.536, 59.881, 67.704, 76.143, 85.542, 95.742, 106.932, 118.85, 131.938, 146.545, 161.742, 177.297]
+right no-crossing t_m/room_m (m=3..10) = [0.8708, 0.6716, 0.5466, 0.4646, 0.4078, 0.3668, 0.3363, 0.313] ; margin m=3 = 12.93 %
+max over m>=3 of t_m/room_m = 0.8707 (m=3)
+b_max at c=1998: X_far 23^{5/4}/1998 = 0.1104 ; for every c: X_far * 0.025690 = 0.1125 ; s_max/1998 = 0.1096 ; t_max/1998 = 0.0887
+share of the P1+P2+RA term in t_m: max_m 0.00200 ; share of F3' in left rows' far term: max_j 0.00452
+inputs: C'_m = c r'_m + 0.034 (m=1,3,20): [2.6146, 14.6488, 275.3747] ; C_j (j=5,20): 41.200 360.536
+full digits: X_far 4.378772693 ; w ['2.0031551', '1.7054705', '1.5833321', '2.7471213'] ; Xs 5.178782225 ; Xt 4.191909885 ; L1 219.035820 / 220.552607 ; t_3 15.587958 room_3 17.902305 ; t_1 4.083545 t_2 9.880177 t_20 177.296202 ; s_20 219.035820 s_5 24.573381

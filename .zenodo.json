@@ -1,0 +1,8 @@
+{
+  "title": "zero-multiplicity-pi-half: programs and certificates for the order of a zero at 1 of polynomials with constant term 1 and coefficients bounded by 1",
+  "upload_type": "software",
+  "creators": [{"name": "Werby, Timothy"}],
+  "description": "Computational companion to the note \"The largest order of a zero at 1 of a polynomial with constant term 1 and coefficients bounded by 1 is (pi/2) sqrt(N) + O(1)\". Contains the exact rational table for 2 <= n <= 200, the ball-arithmetic box certificates for 19 <= c <= 1997 with the program that recomputes and checks them, and the interval-arithmetic and exact-rational programs, inputs and recorded outputs used in the proof for every c >= 1998. The programs and text were produced with Anthropic's Claude models through Claude Code.",
+  "license": "Apache-2.0",
+  "keywords": ["zeros of polynomials", "multiplicity of zeros", "Littlewood-type problems", "interval arithmetic", "computer-assisted proof", "Chebyshev polynomials"]
+}
