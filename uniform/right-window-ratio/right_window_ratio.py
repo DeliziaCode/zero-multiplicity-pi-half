@@ -52,14 +52,18 @@ for _ in range(60):
     if rr.upper() > 1.0287: hi = mid
     else: lo = mid
 print("   the factor 1.0287 covers RB for every x'_20 <= %.4f" % lo)
-# RA cells: A <= C g(x_k^lo - 1), g(t) = t/((t-1)(t-3)); window: g(x^lo - 2)/g(x^lo - 1) (and the 1/(0.7 n - 402) factor needs t' >= 0.7n - 1 - x'_m, already in 402)
+# RA cells: A <= C g(x_k^lo - 1) n/(n-t) / (y_j - t), g(t) = t/((t-1)(t-3)), with n/(n-t) <= 1/0.7 and y_j - t >= 0.7 n - x'_m on cells
+# with t <= 0.3 n; window: g(x^lo - 2)/g(x^lo - 1), and a neighbour cell reaching t <= 0.3 n + 1 changes both (n - t)-type factors:
+# n/(n-t) by at most 1 + 1/(0.7 n - 1) and 1/(y_j - t) by at most 1 + 1/(0.7 n - 1 - x'_m), x'_m <= x'_20.
 def g(t): return t / ((t - 1) * (t - 3))
 def xl(k):
     v = arb(k) - arb("0.01"); q = pi * u0 * v / 2
     return v * v * (q.sin() / q) ** 2
 ra = max((g(xl(k) - 2) / g(xl(k) - 1)) for k in range(21, 40))
 print("RA: max g(x^lo-2)/g(x^lo-1) <= %s (k=21); a neighbour cell reaching past 0.3 n (t <= 0.3 n + 1): n/(n-t) <= 1/(0.7 - 1/n), factor 1 + 1/(0.7 n - 1) <= 1 + %s (n >= %s)" % (up(ra, 7), up(1 / (arb("0.7") * n_lo - 1), 9), n_lo.str(10)))
-print("RA with that factor: <= %s" % up(ra * (1 + 1 / (arb("0.7") * n_lo - 1)), 7))
+f1 = 1 + 1 / (arb("0.7") * n_lo - 1); f2 = 1 + 1 / (arb("0.7") * n_lo - 1 - xm_hi(20))
+print("   and the factor 1/(y_j - t) of the cell bound changes by at most 1 + 1/(0.7 n - 1 - x'_20) <= 1 + %s" % up(f2 - 1, 9))
+print("RA with both factors: <= %s" % up(ra * f1 * f2, 7))
 print("P1 (left cols 2..20), P2 (sliver [3,4]): |sin| <= 1 cell integrals; the windows of columns 1..20 stay in their cells (wall / left no-crossing), so the window entry <= the cell integral: factor 1.")
 # weighted (effective) factor of the RB head for m = 20: sum ratio_p g_p / sum g_p, g_p = (4.0087 p^2 + 2E(p))/(tau (tau - x'))
 E2 = lambda p: arb("4.0386") / (1 - arb("3.01232") / (p * p))

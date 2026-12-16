@@ -193,13 +193,15 @@ for mm in range(1, KM + 1):
         head += (4.0087 * p * p + 2 * E_(p)) * A0 * f1 / (tau_ * (tau_ - xpm_hi))
     head *= 1 + 1e-9
     # RB tail p > P0: u-free per-p bound T(p) = A0 (pi^4/16) Fn * max(Ta, Tb)
-    Fn = 1.0 / (1 - 4 / (0.3 * float(n_lo.lower()))) ** 3 * (1 + 1e-12)
+    # RB columns have y_k + 1 > 0.3 n, so s = x'_p / n < 0.7 + 1/n and n (1 - s) > 0.3 n - 1: cap s <= 0.7 + 1/n_lo
+    nl_ = float(n_lo.lower()); scap = 0.7 + 1.0 / nl_; c3 = (0.3 - 1.0 / nl_) ** 3 * (1 - 1e-12)
+    Fn = 1.0 / (1 - 4 / (0.3 * nl_ - 1)) ** 3 * (1 + 1e-12)
     tail_ = 0.0
     for p in range(P0 + 1, P1 + 1):
         W = 4.0087 * p * p + 2 * E_(p)
         thh = th20hi + (p - 20) * (1 + 1.002 * u0f)
         B = math.pi * thh / 4                                   # c/2 <= 1/(2u) <= B / asin(sqrt(s))
-        smax = min(0.7, sp_hi(p))
+        smax = min(scap, sp_hi(p))
         sc = math.sin(B / W) ** 2 if B / W < math.pi / 2 else 1.0
         # max over u in (0, u0] of min(c/2, W)(1 - s)^-3, with a = asin(sqrt(s)) and c/2 <= B/a: the branch a <= B/W (weight W)
         # increases in a; on the capped branch B/(a cos^6 a) has one interior minimum, so the maximum is the larger of the values
@@ -217,17 +219,17 @@ for mm in range(1, KM + 1):
             tau_ = 0.8105 * p * p - 1.0034
         Ta = Wm / (tau_ * (tau_ - xpm_hi))
         Tb = 0.0
-        if p >= Nmin / 2:                                         # mirror index beyond N/2 (only when N < 2p): weight <= c/2 < p, (1-s)^-3 <= 1/0.3^3
+        if p >= Nmin / 2:                                         # mirror index beyond N/2 (only when N < 2p): weight <= c/2 < p, (1-s)^-3 <= (0.3 - 1/n)^-3
             tb = 0.8105 * (p / 2.0 - 1) ** 2 - 1.0034
-            Tb = p / 0.027 / (tb * (tb - xpm_hi))
+            Tb = p / c3 / (tb * (tb - xpm_hi))
         tail_ += max(Ta, Tb)
     # p > P1: Wm <= (4.0087 p^2 + 8.2)(1 + 0.2/p^2) (s_c <= (pi/(16 p))^2 1.01), tau >= 0.8105 p^2 - 1.0034 - 401: sum <= 4.0088*1.0001/0.8105^2 / (P1 - 1) * (1 + 1e-3)
     tail_ += 4.0088 * 1.0001 / 0.8105 ** 2 / (P1 - 1) * 1.001 * 1.01
     # Mirror indices p > N/2 (when N/2 > P1 they are not in the loop, and 0.8105 p^2 is no lower bound there): weight c w <= c/2 < N/2,
-    # (1-s)^-3 <= 1/0.3^3 (cell in RB: x_k + 1 > 0.3 n), v_p >= v_{ceil(N/2)} >= 0.8105 (N/2)^2 - 0.0034, fewer than N/2 such columns:
-    # sum <= (N/2)(N/2)/0.027 / ((0.2025 N^2 - 1.0034)(0.2025 N^2 - 1.0034 - 402)), decreasing in N -> value at Nmin
+    # (1-s)^-3 <= (0.3 - 1/n)^-3 (cell in RB: x_k + 1 > 0.3 n), v_p >= v_{ceil(N/2)} >= 0.8105 (N/2)^2 - 0.0034, fewer than N/2 such columns:
+    # sum <= (N/2)(N/2)/(0.3 - 1/n)^3 / ((0.2025 N^2 - 1.0034)(0.2025 N^2 - 1.0034 - 402)), decreasing in N -> value at Nmin
     tbN = 0.8105 * (Nmin / 2.0) ** 2 - 1.0034
-    tail_ += (Nmin / 2.0) ** 2 / 0.027 / (tbN * (tbN - 402.0))
+    tail_ += (Nmin / 2.0) ** 2 / c3 / (tbN * (tbN - 402.0))
     tail_ *= A0 * (math.pi ** 4 / 16) * Fn * (1 + 1e-9)
     parts[mm] = dict(first=first, second=second, head=head, tail=tail_, K=Khi, xpm=xpm_hi, terms=terms)
     print("m=%2d K_R<=%.5f  section first %.4f second %.4f | RB head(21..%d) %.4f tail %.4f (%.0fs)" % (mm, Khi, first, second, P0, head, tail_, time.time() - t0), flush=True)

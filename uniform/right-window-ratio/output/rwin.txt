@@ -7,6 +7,7 @@ RB: max ratio window/table over m <= 20, p >= 21 (decreasing in p, increasing in
    ratio at x'_20 = 400.6747 : <= 1.0287583
    the factor 1.0287 covers RB for every x'_20 <= 400.5912
 RA: max g(x^lo-2)/g(x^lo-1) <= 1.0023013 (k=21); a neighbour cell reaching past 0.3 n (t <= 0.3 n + 1): n/(n-t) <= 1/(0.7 - 1/n), factor 1 + 1/(0.7 n - 1) <= 1 + 0.000000882 (n >= [1621138.938 +/- 2.78e-4])
-RA with that factor: <= 1.0023021
+   and the factor 1/(y_j - t) of the cell bound changes by at most 1 + 1/(0.7 n - 1 - x'_20) <= 1 + 0.000000882
+RA with both factors: <= 1.0023030
 P1 (left cols 2..20), P2 (sliver [3,4]): |sin| <= 1 cell integrals; the windows of columns 1..20 stay in their cells (wall / left no-crossing), so the window entry <= the cell integral: factor 1.
 RB head m = 20: weighted window factor over p = 21..200 <= 1.01111 (max 1.0286 only on p = 21)
