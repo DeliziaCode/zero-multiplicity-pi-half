@@ -7,15 +7,28 @@ u <= 5e-4: coarse enclosure intersected with the fine one where it exists) in pl
   sigma_k = (-1)^(k-1); cth: two-sided values for k = 1..5, 10, 20 (Computation 'node offsets', Appendix A), else
   [(1998/1999) k^2 (2 - 0.8243 k^2/1999), 2.0043 k^2 + E(k)];
   c|delta| <= (1/2)|N^-1| c|rhat_{1..4}|,  rooms c theta_k^lo - c|delta_k|,
-  middle-row centring 2(0.06597 c|d1| + sum_{k=2..4} 1.03235 (1/(2k^2 0.99999) + 1/681.8) c|dk|).
+  middle-row centring 2(0.065974 c|d1| + sum_{k=2..4} 1.03235 (1/(2k^2 0.99999) + 1/681.8) c|dk|).
 Run first with the limit tables (data/inputs.json), then with the signed section enclosures (data/pieces/) and the matrix bound |N^-1| of
 Appendix B.
 Arithmetic: python-flint balls (128 bits); float64 outward-rounded interval hulls of the pieces.
 Usage: python3 centring.py        (writes output/cent454.json; prints three lines: tables, section enclosures + |N^-1|, section
   enclosures + table |N^-1|)
-Prints: signed first-order sums, c|rhat|, c|delta|, rooms, middle centring.
+Prints: signed first-order sums, c|rhat| (rounded up at the 5th decimal), c|delta| and the middle centring (rounded up at the 4th),
+  rooms (rounded down at the 4th).
 """
 import pickle, json, math, os
+
+
+def up(x, d):
+    """x rounded up at the d-th decimal (outward for an upper bound; the 1e-12 relative pad covers float rounding of x)"""
+    return math.ceil(x * 10 ** d * (1 + 1e-12)) / 10 ** d
+
+
+def dn(x, d):
+    """x rounded down at the d-th decimal (for a lower bound)"""
+    return math.floor(x * 10 ** d * (1 - 1e-12)) / 10 ** d
+
+
 from flint import arb, ctx
 ctx.prec = 128
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -52,9 +65,9 @@ def finish(tag, sums_list, Ninv):
     rh = [max(abs(lo[j] - rest[j]), abs(hi[j] + rest[j])) for j in range(4)]
     cdel = [0.5 * sum(Ninv[i][l] * rh[l] for l in range(4)) for i in range(4)]
     rooms = [cth[k][0] - cdel[k - 1] for k in range(1, 5)]
-    cm = 2 * (0.06597 * cdel[0] + sum(1.03235 * (1 / (2 * k * k * 0.99999) + 1 / 681.8) * cdel[k - 1] for k in range(2, 5)))
-    print("%s: signed first-order sums %s ; c|rhat| <= %s ; c|delta| <= %s ; rooms %s ; middle centring %.4f" % (
-        tag, ["[%.4f, %.4f]" % (lo[j], hi[j]) for j in range(4)], [round(x, 4) for x in rh], [round(x, 4) for x in cdel], [round(x, 4) for x in rooms], cm))
+    cm = 2 * (0.065974 * cdel[0] + sum(1.03235 * (1 / (2 * k * k * 0.99999) + 1 / 681.8) * cdel[k - 1] for k in range(2, 5)))
+    print("%s: signed first-order sums %s ; c|rhat| <= %s ; c|delta| <= %s ; rooms %s ; middle centring %s" % (
+        tag, ["[%.4f, %.4f]" % (lo[j], hi[j]) for j in range(4)], [up(x, 5) for x in rh], [up(x, 4) for x in cdel], [dn(x, 4) for x in rooms], up(cm, 4)))
     return cdel, rooms, cm
 # (1) tables: I_inf - delta +- eps
 def tab_entry(j, k):

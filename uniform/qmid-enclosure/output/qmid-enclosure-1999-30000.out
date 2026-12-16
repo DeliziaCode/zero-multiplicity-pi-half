@@ -1,3 +1,3 @@
-INTERVALS: 223441959 pairs (N, j0), N in [1999, 30000]; max q_hi = 3.026623822 at (N, j0) = (3527, 21); max q_lo = 3.026623822 at (3527, 21); max relative width 1.24e-14 [201s]
+INTERVALS: 223441959 pairs (N, j0), N in [1999, 30000]; max q_hi = 3.026637805 at (N, j0) = (3527, 21); max q_lo = 3.026637805 at (3527, 21); max relative width 1.24e-14 [637s]
 pairs with q_hi >= 2.85: 104985
-ARB: 132987 pairs (104985 top, 28002 random): numpy interval contains arb ball (to 1e-12) in all but 0; max arb upper bound 3.026623822 at (3527, 21); max arb_hi/numpy_hi 1.000000000000 [306s]
+ARB: 132987 pairs (104985 top, 28002 random): numpy interval contains arb ball (to 1e-12) in all but 0; max arb upper bound 3.026637805 at (3527, 21); max arb_hi/numpy_hi 1.000000000000 [840s]

@@ -201,10 +201,16 @@ for mm in range(1, KM + 1):
         B = math.pi * thh / 4                                   # c/2 <= 1/(2u) <= B / asin(sqrt(s))
         smax = min(0.7, sp_hi(p))
         sc = math.sin(B / W) ** 2 if B / W < math.pi / 2 else 1.0
+        # max over u in (0, u0] of min(c/2, W)(1 - s)^-3, with a = asin(sqrt(s)) and c/2 <= B/a: the branch a <= B/W (weight W)
+        # increases in a; on the capped branch B/(a cos^6 a) has one interior minimum, so the maximum is the larger of the values
+        # at the cap switch a = B/W (s = sc) and at the end s = smax (or the value at smax if the switch lies beyond it)
         if sc >= smax:
             Wm = W / (1 - smax) ** 3
         else:
             Wm = max(W / (1 - sc) ** 3, B / (math.asin(math.sqrt(smax)) * (1 - smax) ** 3))
+        if mm == 1 and p in (201, 1000, 5000):
+            print("   RB tail weight p=%d: W_p=%.7f (limit u->0), at the cap switch %.7f, at s_max %.7f -> max %.7f"
+                  % (p, W, W / (1 - min(sc, smax)) ** 3, (B / (math.asin(math.sqrt(smax)) * (1 - smax) ** 3)) if sc < smax else W / (1 - smax) ** 3, Wm), flush=True)
         if p <= 1000:
             tau_ = xp_lo_mirror(p) - 1
         else:

@@ -8,10 +8,18 @@ T = t-part ratio, bounded explicitly.
 Inputs: x'_p >= v^2 sinc^2(pi u0 v / 2), v = 19.99 + (p - 20) (mirror node bound); x'_m <= lam_bar m^2 + 3.2/N (Lemma 'node shift'(b)),
 lam_bar = nu2_hi pi^2/4 ((N+1)/N)^2 at N >= 1999, nu2_hi = 0.405286074.
 Usage: python3 right_window_ratio.py      (u0 = 1/2000)
-Prints lam_bar, the ratio RB (max over m <= 20, p >= 21), the threshold of x'_20, the ratio RA, and the weighted factor for m = 20.
+Prints (every bound as an upper end rounded up) lam_bar, the ratio RB (max over m <= 20, p >= 21), the threshold of x'_20, the ratio RA, and the weighted factor for m = 20.
 """
+import math
+from fractions import Fraction
 from flint import arb, ctx
 ctx.prec = 128
+def up(x, d):
+    """Decimal string of an upper bound of the ball x, rounded up at d decimals (exact: the upper end as a fraction)."""
+    m, e = x.upper().mid().man_exp()
+    q = Fraction(int(m)) * (Fraction(2) ** int(e))
+    k = math.ceil(q * 10 ** d)
+    return "%.*f" % (d, Fraction(k, 10 ** d))
 pi = arb.pi()
 u0 = arb(1) / 2000; Nmin = 1999
 nu_hi = arb("0.405286074")
@@ -31,11 +39,11 @@ for m in range(1, 21):
         r = tau * (tau - xm) / ((tau - 1) * (tau - 1 - xm)) * T
         if best is None or r.upper() > best[0].upper(): best = (r, m, p)
 r, m, p = best
-print("RB: max ratio window/table over m <= 20, p >= 21 (decreasing in p, increasing in x'_m): %s at (m, p) = (%d, %d) ; upper %.7f" % (r.str(10), m, p, float(r.upper())))
-for xx in ("400.4023", "400.45", "400.5", "400.6747"):
+print("RB: max ratio window/table over m <= 20, p >= 21 (decreasing in p, increasing in x'_m): %s at (m, p) = (%d, %d) ; upper bound %s" % (r.str(10), m, p, up(r, 7)))
+for xx in ("400.4023", "400.4033", "400.45", "400.5", "400.6747"):
     tau = xp_lo(21) - 1; xm = arb(xx)
     rr = tau * (tau - xm) / ((tau - 1) * (tau - 1 - xm)) * T
-    print("   ratio at x'_20 = %s : %.7f" % (xx, float(rr.upper())))
+    print("   ratio at x'_20 = %s : <= %s" % (xx, up(rr, 7)))
 # x'_20 threshold where the ratio reaches 1.0287
 lo, hi = 400.0, 401.0
 for _ in range(60):
@@ -50,7 +58,8 @@ def xl(k):
     v = arb(k) - arb("0.01"); q = pi * u0 * v / 2
     return v * v * (q.sin() / q) ** 2
 ra = max((g(xl(k) - 2) / g(xl(k) - 1)) for k in range(21, 40))
-print("RA: max g(x^lo-2)/g(x^lo-1) = %.7f (k=21); 1/0.7 -> 1/(0.7 - 1/n) adds <= %.1e" % (float(ra.upper()), float((1 / (arb("0.7") * n_lo - 1)).upper())))
+print("RA: max g(x^lo-2)/g(x^lo-1) <= %s (k=21); a neighbour cell reaching past 0.3 n (t <= 0.3 n + 1): n/(n-t) <= 1/(0.7 - 1/n), factor 1 + 1/(0.7 n - 1) <= 1 + %s (n >= %s)" % (up(ra, 7), up(1 / (arb("0.7") * n_lo - 1), 9), n_lo.str(10)))
+print("RA with that factor: <= %s" % up(ra * (1 + 1 / (arb("0.7") * n_lo - 1)), 7))
 print("P1 (left cols 2..20), P2 (sliver [3,4]): |sin| <= 1 cell integrals; the windows of columns 1..20 stay in their cells (wall / left no-crossing), so the window entry <= the cell integral: factor 1.")
 # weighted (effective) factor of the RB head for m = 20: sum ratio_p g_p / sum g_p, g_p = (4.0087 p^2 + 2E(p))/(tau (tau - x'))
 E2 = lambda p: arb("4.0386") / (1 - arb("3.01232") / (p * p))
@@ -59,4 +68,4 @@ for p in range(21, 201):
     tau = xp_lo(p) - 1; xm = xm_hi(20)
     gp = (arb("4.0087") * p * p + 2 * E2(p)) / (tau * (tau - xm))
     num += gp * tau * (tau - xm) / ((tau - 1) * (tau - 1 - xm)) * T; dnm += gp
-print("RB head m = 20: weighted window factor over p = 21..200 = %.5f (max 1.0286 only on p = 21)" % float((num / dnm).upper()))
+print("RB head m = 20: weighted window factor over p = 21..200 <= %s (max 1.0286 only on p = 21)" % up(num / dnm, 5))

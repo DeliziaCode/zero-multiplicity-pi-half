@@ -1,22 +1,22 @@
 P1  Qa(21) = [2.903674262 +/- 1.51e-11]
 P1  max_(22<=j<=400) Qa(j) <= 2.876708 (j=22); Qa(22) = [2.8767077 +/- 2.40e-8]
-P1  tail majorant for j >= 400: 1.923001 (decreasing; a=[2.07056 +/- 1.42e-6], b=[4.72582 +/- 4.16e-6], 4-b/a=[1.7176 +/- 1.31e-5])
-P2  Xbar(sqrt 3750) <= 0.041232  (pieces 1.57e-05, 8.38e-06, 4.12e-02, 6.13e-07); branch I bound Qa(21)+Xbar <= 2.944906
+P1  tail majorant for j >= 400: 1.923002 (decreasing; a=[2.07056 +/- 1.42e-6], b=[4.72582 +/- 4.16e-6], 4-b/a=[1.7176 +/- 1.31e-5])
+P2  Xbar(sqrt 3750) <= 0.041233  (pieces 1.57e-05, 8.38e-06, 4.12e-02, 6.13e-07); branch I bound Qa(21)+Xbar <= 2.944907
 P2  Xbar(100) <= 3.594e-02
 P2  Xbar(1000) <= 1.980e-02
 P2  Xbar(10000) <= 1.111e-02
 P2  Xbar(1000000) <= 3.513e-03
-P3/P4 m=61 N in [30000,30751]: branch II <= 2.574643, branch III <= 0.582549
-P3/P4 m=62 N in [30752,31751]: branch II <= 2.569353, branch III <= 0.582202
-P3/P4 m=63 N in [31752,32767]: branch II <= 2.564149, branch III <= 0.573769
-P3/P4 m=64 N in [32768,33799]: branch II <= 2.559067, branch III <= 0.573482
-P3/P4 m=70 N in [39200,40327]: branch II <= 2.530468, branch III <= 0.557045
-P3/P4 m=100 N in [80000,81607]: branch II <= 2.421496, branch III <= 0.484381
-P3/P4 m=200 N in [320000,323207]: branch II <= 2.223547, branch III <= 0.385120
-P3/P4 m=1000 N in [8000000,8016007]: branch II <= 1.797326, branch III <= 0.242837
-P3/P4 m=5999 N in [287904008,287999999]: branch II <= 1.375092, branch III <= 0.152889
-P3  branch II, 61 <= M1 < 6000: max bound 2.574643 at M1 = 61
+P3/P4 m=61 N in [30000,30751]: branch II <= 2.574659, branch III <= 0.582549
+P3/P4 m=62 N in [30752,31751]: branch II <= 2.569369, branch III <= 0.582203
+P3/P4 m=63 N in [31752,32767]: branch II <= 2.564165, branch III <= 0.573769
+P3/P4 m=64 N in [32768,33799]: branch II <= 2.559083, branch III <= 0.573483
+P3/P4 m=70 N in [39200,40327]: branch II <= 2.530484, branch III <= 0.557046
+P3/P4 m=100 N in [80000,81607]: branch II <= 2.421512, branch III <= 0.484381
+P3/P4 m=200 N in [320000,323207]: branch II <= 2.223563, branch III <= 0.385121
+P3/P4 m=1000 N in [8000000,8016007]: branch II <= 1.797340, branch III <= 0.242837
+P3/P4 m=5999 N in [287904008,287999999]: branch II <= 1.375104, branch III <= 0.152889
+P3  branch II, 61 <= M1 < 6000: max bound 2.574659 at M1 = 61
 P4  branch III, 61 <= M1 < 6000: max bound 0.582549 at M1 = 61
-P3  tail M1 >= 6000: branch II <= g(MT) = 1.375056;  P4 tail N >= 288000000: branch III <= g3 = 0.152873
-P3  continuous g(m) at m=61: 2.574729;  g3(30000) = 0.583667
-TOTAL  q_j(N) <= 2.944906 for every N >= 30000 and every 21 <= j0 <= N/2 (ball arithmetic + analytic monotonicity)
+P3  tail M1 >= 6000: branch II <= g(MT) = 1.375068;  P4 tail N >= 288000000: branch III <= g3 = 0.152873
+P3  continuous g(m) at m=61: 2.574745;  g3(30000) = 0.583667
+TOTAL  q_j(N) <= 2.944907 for every N >= 30000 and every 21 <= j0 <= N/2 (ball arithmetic + analytic monotonicity)

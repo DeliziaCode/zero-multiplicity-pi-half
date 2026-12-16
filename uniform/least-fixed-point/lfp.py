@@ -10,7 +10,7 @@ end-region factor 26/15 / 1.8007 divided by 1998 without Lambda_f, the right sli
 diagonal 0.0065 of Computation 'diagonal'; outward repair of every printed decimal input.)
 Method: monotone iteration from 0 in float64, then xbar = (1+1e-9) x, every input inflated by 1e-12 relative (+1e-15 on section entries);
 F(xbar) <= xbar is VERIFIED IN EXACT RATIONAL ARITHMETIC (fractions.Fraction), and the two lumping inequalities L1, L2 are checked at xbar.
-Usage: python3 lfp.py LAMF01 QMID [sigma0_diag [CENT_JSON RSUB_JSON RENVL INPUTS_JSON]]      (the note's run: 1.0287 3.026624 0.0065; ../centring/output/cent454.json,
+Usage: python3 lfp.py LAMF01 QMID [sigma0_diag [CENT_JSON RSUB_JSON RENVL INPUTS_JSON]]      (the note's run: 1.0287 3.026638 0.0065; ../centring/output/cent454.json,
   ../right-residuals/output/rsub454.json, ../layer-left-rows/output/layer_left-2000-450-16.txt, output/lfp-inputs.json are the defaults; run lfp_inputs.py first)
 Prints: 'EXACT post-fixed-point check F(xbar) <= xbar: True', X_far, the walls and rooms, s_j, t_m, the ratios, the lumping checks.
 """

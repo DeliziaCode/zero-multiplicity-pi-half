@@ -29,6 +29,10 @@ def ub(x):
     return float(x.upper())
 
 
+def u6(v):  # an upper bound printed with 6 decimals, rounded up (outward)
+    return "%.6f" % (math.ceil(float(v) * 1e6) / 1e6)
+
+
 def E(p):
     return A("4.0386") / (1 - A("3.01232") / (p * p))
 
@@ -65,7 +69,7 @@ qa21 = Qa(21)
 say(f"P1  Qa(21) = {qa21.str(10)}")
 J0 = 400
 worst = max(range(22, J0 + 1), key=lambda j: ub(Qa(j)))
-say(f"P1  max_(22<=j<={J0}) Qa(j) <= {ub(Qa(worst)):.6f} (j={worst}); Qa(22) = {Qa(22).str(8)}")
+say(f"P1  max_(22<=j<={J0}) Qa(j) <= {u6(ub(Qa(worst)))} (j={worst}); Qa(22) = {Qa(22).str(8)}")
 assert all(ub(Qa(j)) < float(qa21.lower()) for j in range(22, J0 + 1))
 # tail j >= J0: P(j) <= j(a ln j + b) + K, H_2j <= ln 2j + gamma + 1/(4j)
 a = TD * (A("1.002175") + A("1.0035"))
@@ -76,7 +80,7 @@ K = TD * (-A("2.0048") + A("6.111") + A("8.18") * (jj.log() + A("1.2953")) / jj 
     + (A("4.0087") * jj * jj + 2 * E(jj)) * A("6.465") / (2 * (A("0.8105") * jj * jj - A("1.01")))
 assert float((4 - b / a).upper()) < math.log(J0)  # (a ln j + b) j^(-1/4) decreasing for j >= J0
 tail = (a * jj.log() + b) / (2 * jj ** A("0.25")) + K / (2 * jj ** A("1.25"))
-say(f"P1  tail majorant for j >= {J0}: {ub(tail):.6f} (decreasing; a={a.str(6)}, b={b.str(6)}, 4-b/a={(4-b/a).str(5)})")
+say(f"P1  tail majorant for j >= {J0}: {u6(ub(tail))} (decreasing; a={a.str(6)}, b={b.str(6)}, 4-b/a={(4-b/a).str(5)})")
 assert ub(tail) < float(qa21.lower())
 
 
@@ -94,8 +98,8 @@ def Xbar(y):
 
 y0 = A("3750").sqrt()
 xb, parts = Xbar(y0)
-say(f"P2  Xbar(sqrt 3750) <= {ub(xb):.6f}  (pieces {', '.join('%.2e' % ub(t) for t in parts)}); "
-    f"branch I bound Qa(21)+Xbar <= {ub(qa21 + xb):.6f}")
+say(f"P2  Xbar(sqrt 3750) <= {u6(ub(xb))}  (pieces {', '.join('%.2e' % ub(t) for t in parts)}); "
+    f"branch I bound Qa(21)+Xbar <= {u6(ub(qa21 + xb))}")
 # Xbar at y = m (exact M1 = m case is smaller; this is only the continuous relaxation)
 for yy in (100, 1000, 10 ** 4, 10 ** 6):
     say(f"P2  Xbar({yy}) <= {ub(Xbar(yy)[0]):.3e}")
@@ -114,7 +118,7 @@ def G2(m, Nlo, Nhi):
     assert m + 1 <= Llo and 8 * (m + 1) <= Nlo
     # N/sinc(J pi/N) = J pi / sin(J pi/N) is increasing in N (J pi/N <= pi/2): evaluate at the point Nhi
     NB = (J.log() + A("1.2953")) / (8 * J) * J * PI / (J * PI / Nhi).sin()
-    NC1 = A("0.1462") * N * (J.log() - A("0.627")) / J + A("0.215")
+    NC1 = A("0.146203") * N * (J.log() - A("0.627")) / J + A("0.215")
     Ndg = N / 4 * A("6.465") / (A("0.8105") * J * J - A("1.01"))
     q = (TD * (NA_full(m, N) + NB + NC1) + SL + Ndg + CEN) / (2 * J ** A("1.25"))
     c2 = TD * A("0.03375") * (1 + arb(Nhi).log()) / arb(Llo) ** A("1.25")
@@ -140,9 +144,9 @@ for m in range(61, MT):
     if v2 > b2[0]: b2 = (v2, m)
     if v3 > b3[0]: b3 = (v3, m)
     if m in (61, 62, 63, 64, 70, 100, 200, 1000, 5999):
-        say(f"P3/P4 m={m} N in [{Nlo},{Nhi}]: branch II <= {v2:.6f}, branch III <= {v3:.6f}")
-say(f"P3  branch II, 61 <= M1 < {MT}: max bound {b2[0]:.6f} at M1 = {b2[1]}")
-say(f"P4  branch III, 61 <= M1 < {MT}: max bound {b3[0]:.6f} at M1 = {b3[1]}")
+        say(f"P3/P4 m={m} N in [{Nlo},{Nhi}]: branch II <= {u6(v2)}, branch III <= {u6(v3)}")
+say(f"P3  branch II, 61 <= M1 < {MT}: max bound {u6(b2[0])} at M1 = {b2[1]}")
+say(f"P4  branch III, 61 <= M1 < {MT}: max bound {u6(b3[0])} at M1 = {b3[1]}")
 
 
 # tails M1 >= MT (N >= 8 MT^2): closed forms, each piece decreasing (conditions asserted)
@@ -150,7 +154,7 @@ def g2(m):
     J = arb(m + 1)
     NA = A("2.0048") * m + A("6.845") + 2 * J * J / m
     NB = (J.log() + A("1.2953")) * PI / (8 * (PI / (8 * J)).sin())
-    NC1 = A("1.1696") * J * (J.log() - A("0.627")) + A("0.215")
+    NC1 = A("1.169624") * J * (J.log() - A("0.627")) + A("0.215")
     Ndg = A("1.61625") * 8 * J * J / (A("0.8105") * J * J - A("1.01"))
     Llo = ((8 * arb(m) ** 2 - 2) / 4).sqrt()
     c2 = TD * A("0.03375") * (1 + (8 * J * J).log()) / Llo ** A("1.25")
@@ -169,9 +173,9 @@ def g3(N):
 
 assert math.log(MT + 1) > 4 + 0.627 and math.log(MT + 1) + 1.2953 > 4
 t2, t3 = ub(g2(MT)), ub(g3(8 * MT * MT))
-say(f"P3  tail M1 >= {MT}: branch II <= g(MT) = {t2:.6f};  P4 tail N >= {8*MT*MT}: branch III <= g3 = {t3:.6f}")
-say(f"P3  continuous g(m) at m=61: {ub(g2(61)):.6f};  g3(30000) = {ub(g3(30000)):.6f}")
+say(f"P3  tail M1 >= {MT}: branch II <= g(MT) = {u6(t2)};  P4 tail N >= {8*MT*MT}: branch III <= g3 = {u6(t3)}")
+say(f"P3  continuous g(m) at m=61: {u6(ub(g2(61)))};  g3(30000) = {u6(ub(g3(30000)))}")
 tot = max(ub(qa21 + xb), b2[0], b3[0], t2, t3)
-say(f"TOTAL  q_j(N) <= {tot:.6f} for every N >= 30000 and every 21 <= j0 <= N/2 (ball arithmetic + analytic monotonicity)")
+say(f"TOTAL  q_j(N) <= {u6(tot)} for every N >= 30000 and every 21 <= j0 <= N/2 (ball arithmetic + analytic monotonicity)")
 os.makedirs(OUT, exist_ok=True)
 open(os.path.join(OUT, "ball.txt"), "w").write("\n".join(lines) + "\n")

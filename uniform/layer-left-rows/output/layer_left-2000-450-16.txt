@@ -39,7 +39,7 @@ j=19 K<=7.49128  c r_j <= 332.6175  [section first-order 150.2821, second-order 
       largest section terms (k, 2 Th_k Ub_jk, Th_k^2 s2/998): (20, 33.429, 15.316); (18, 33.335, 13.317); (17, 16.210, 6.022); (16, 10.605, 3.644)
 j=20 K<=8.29668  c r_j <= 353.9673  [section first-order 128.8651, second-order 43.0424; far: cells 21..450 174.7794, tail 6.4527, end 8.28e-01]  c r_j / j = 17.698
       largest section terms (k, 2 Th_k Ub_jk, Th_k^2 s2/998): (19, 36.588, 15.564); (18, 17.764, 7.075); (17, 11.598, 4.304); (16, 8.547, 2.935)
-max_j c r_j = 353.9673 ; max_j c r_j / j = 37.9613 ; (14s)
+max_j c r_j = 353.9673 ; max_j c r_j / j = 37.9613 ; (164s)
 CRL 1 37.961340
 CRL 2 40.909511
 CRL 3 22.559265
@@ -87,4 +87,4 @@ CEN 17 1.984244   c r_j + c|cen_j| <= 279.5224
 CEN 18 1.976947   c r_j + c|cen_j| <= 307.5871
 CEN 19 1.970853   c r_j + c|cen_j| <= 334.5883
 CEN 20 1.965719   c r_j + c|cen_j| <= 355.9330
-CENMID c|cen_j| <= 4.416697 for every middle row
+CENMID c|cen_j| <= 4.416779 for every middle row

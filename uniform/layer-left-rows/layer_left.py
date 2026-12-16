@@ -293,8 +293,8 @@ for k in range(1, 5):
 for j in range(5, KM + 1):
     cen = 2 * sum(Ub[j - 1, k - 1] * cdel[k - 1] for k in range(1, 5))
     print("CEN %d %.6f   c r_j + c|cen_j| <= %.4f" % (j, cen, up(res[j]) + cen))
-# middle rows (21 <= j <= c-20): |Rbar_j(3)| <= 0.06597 (Lemma SLIVER), |Rbar_j(a_k)| <= 1.03235 F_jk <= 1.03235 (1/(2 k^2 0.99999) + 1/(2 (357 - 16.1)))
-cmid = 2 * (0.06597 * cdel[0] + 1.03235 * sum((0.5 / (k * k * 0.99999) + 0.5 / (357 - 16.1)) * cdel[k - 1] for k in range(2, 5)))
+# middle rows (21 <= j <= c-20): |Rbar_j(3)| <= 0.065974 (Lemma SLIVER), |Rbar_j(a_k)| <= 1.03235 F_jk <= 1.03235 (1/(2 k^2 0.99999) + 1/(2 (357 - 16.1)))
+cmid = 2 * (0.065974 * cdel[0] + 1.03235 * sum((0.5 / (k * k * 0.99999) + 0.5 / (357 - 16.1)) * cdel[k - 1] for k in range(2, 5)))
 print("CENMID c|cen_j| <= %.6f for every middle row" % cmid)
 
 DUMP['cdel'] = cdel; DUMP['crh'] = crh; DUMP['Ninv'] = NA
