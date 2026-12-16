@@ -10,7 +10,8 @@ mirror form'): right-layer column with mirror index p (cell [n - p^2 - 1, n - p^
      Ub'_mp = |Iinf'_mp - delta_mp| + u E'_mp (E' table data/mirror-K20-u1000-NS64.txt, the mirror convergence table produced
         by mirror_model.py; limit entries as acb.integral balls of the right-layer limit density),
      s2'_mp = sup G'_m * sup |psi'_v| on v in [p^2, p^2 + Th'_p/cmin] (p != m; closed form |R_m| = G'_m |sin psi'|, psi'(v_p) = 0),
-     s2'_mm = sup |R_m'| by the product form;
+     s2'_mm = sup |R_m'| by the product form (the value used is computed in floating point with relative margins 1e-9 and
+       1e-6 and asserted to be at least the upper end of a ball-arithmetic enclosure of the same bound: DIAG lines);
   c (1 - theta_p) <= Th'_p = min(2.0043 p^2 + 0.0052, box enclosure of (v_p - p^2)/u) (Lemmas 'node shift' and 'dipole weight').
 Far columns (Theorem 'far columns, right rows', with the dipole weight):
   P1 (left columns 2..20) and P2 (sliver cell [3,4]): |D| <= 2 int|R_j|; c * (u0-box bound) <= bound / u0;
@@ -18,10 +19,10 @@ Far columns (Theorem 'far columns, right rows', with the dipole weight):
   RB (x_k + 1 > 0.3 n, mirror index p >= 21): |D| <= w_p G*Phi*, c w_p <= min(c/2, 4.0087 p^2 + 2E(p)); the cell bound of the
      right far-column theorem; head p <= P0 cell by cell; p > P0 by a u-free per-p bound (max over u of weight x (1 - s)^-3).
 Usage: python3 layer_right.py den P0 P1 NS [dump.json]    (the note's run: 2000 200 5000 16)
-Prints: the limit-entry check, per row m the parts of c r_m, the RA column sum, the 'CRR' lines (c r_m and the lower end of c(v_m - m^2)).
+Prints: the limit-entry check, per row m a DIAG line (diagonal second-order bound) and the parts of c r_m, the RA column sum, the 'CRR' lines (c r_m and the lower end of c(v_m - m^2)).
 """
 import sys, os, time, re, math, json
-DUMP = {'K': {}, 'S2R': {}, 'Thp': {}, 'Thp_lo': {}, 'xpm_hi': {}, 'rows': {}}
+DUMP = {'K': {}, 'S2R': {}, 'Thp': {}, 'Thp_lo': {}, 'xpm_hi': {}, 'rows': {}, 'diag': {}}
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'shared', 'lib'))
 import mirror_model as MR
 from mirror_model import *
@@ -142,6 +143,40 @@ def diag_S(mm):
     Qhi += 0.5 / (0.2 * Nmin - 402.0 / Nmin)
     return max(Phi_ - Qlo, Qhi - Plo) * (1 + 1e-9)
 
+def diag_S_ball(mm):
+    """Ball-arithmetic version of diag_S (added 2026-12-16): the same node ranges, every bound and sum enclosed in python-flint
+    balls (no relative margin). Returns (S_m, theta_hi, s'_mm) as exact upper ends, s'_mm = exp(theta_hi S_m) S_m."""
+    vlo_b = {p: arb(p * p) for p in range(1, KM + 1)}
+    vhi_b = {p: p * p + arb(Thp[p]) / cmin for p in range(1, KM + 1)}
+    lo, hi = vlo_b[mm], vhi_b[mm]
+    P_lo = arb(0); P_hi = arb(0)
+    for p in range(1, mm):
+        assert (lo - vhi_b[p]) > 0
+        P_lo += 1 / (hi - vlo_b[p]); P_hi += 1 / (lo - vhi_b[p])
+    Q_lo = arb(0); Q_hi = arb(0)
+    for p in range(mm + 1, KM + 1):
+        assert (vlo_b[p] - hi) > 0
+        Q_lo += 1 / (vhi_b[p] - lo); Q_hi += 1 / (vlo_b[p] - hi)
+    lam_b = CR.nu.v.upper() * pi * pi / 4 * (arb(Nmin + 1) / Nmin) ** 2
+    for p in range(21, 1001):
+        v = arb("19.99") + (p - 20); q = pi * u0 * v / 2
+        xl = v * v * (q.sin() / q) ** 2
+        assert (xl - hi) > 0
+        Q_hi += 1 / (xl - hi)
+        if p < 500:
+            Q_lo += 1 / (lam_b * p * p + arb("3.2") / Nmin - lo)
+    c8 = arb("0.8105"); hh = hi + arb("0.0034")
+    for p in range(1001, 400000):
+        Q_hi += 1 / (c8 * p * p - hh)
+    Mt = 400000      # sum_{p >= Mt} 1/(c8 p^2 - hh) <= (1/(c8 (Mt - 1))) / (1 - hh/(c8 Mt^2))
+    Q_hi += 1 / (c8 * (Mt - 1)) / (1 - hh / (c8 * Mt * Mt))
+    Q_hi += arb("0.5") / (arb("0.2") * Nmin - arb(402) / Nmin)
+    x = (P_hi - Q_lo).upper(); y = (Q_hi - P_lo).upper()
+    D = x if x > y else y
+    th = (hi - lo).upper()
+    s2 = ((th * D).exp() * D).upper()
+    return D, th, s2
+
 # ---------------- far parts, computed later with the left box for P2 ----------------
 def E_(p):
     return 4.0386 / (1 - 3.01232 / (p * p))
@@ -174,6 +209,11 @@ for mm in range(1, KM + 1):
             S = diag_S(mm)
             th_hi = vhi[mm] - vlo[mm]
             s2 = math.exp(th_hi * S) * S * 1.000001
+            Db, thb, s2b = diag_S_ball(mm)
+            assert arb(s2) >= s2b, ("diagonal: float value below the ball bound", mm)
+            DUMP['diag'][mm] = dict(S_ball=float(Db.upper()), theta_ball=float(thb.upper()), s_mm_ball=float(s2b.upper()), s_mm_used=s2)
+            print("DIAG m=%2d  S_m <= %.9f  theta_hi = %.9f  s'_mm <= %.9f (ball)  value used %.9f" % (
+                mm, float(Db.upper()), float(thb.upper()), float(s2b.upper()), s2), flush=True)
         else:
             s2 = s2_off(mm, p)
             DUMP['S2R']['%d,%d' % (mm, p)] = s2

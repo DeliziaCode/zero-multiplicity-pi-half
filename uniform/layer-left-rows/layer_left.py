@@ -8,7 +8,9 @@ Section columns k <= 20 (cells I_1 = [3,4], I_k = [k^2, k^2+1]; a = left end, th
   exact identity D_jk = sigma_k [ 2 theta_k Rbar_j(a_k) - 2 int_a^y R_j ]  (Lemma 'cell identity')
   => |D_jk| <= 2 theta_k Ub_jk + theta_k^2 s2_jk, with Ub_jk >= |Rbar_j(a_k) - delta_jk| (section entries from the tables in
      data/, every c >= 998), s2_jk = 2 sup_{I_k} G_j sup_{I_k} Phi_t (k != j, k >= 2; |R_j| = G_j |sin 2Phi|),
-     s2_j1 = C_Q |R_j(3.5)|/(3.5 - y_1) (j >= 2), s2_jj = sup_{[a_j,y_j]} |R_j'| by the product form (diagonal);
+     s2_j1 = C_Q |R_j(3.5)|/(3.5 - y_1) (j >= 2), s2_jj = sup_{[a_j,y_j]} |R_j'| by the product form (diagonal; the
+     value used is computed in floating point with relative margins 1e-9 and 1e-6 and asserted to be at least the upper end of a
+     ball-arithmetic enclosure of the same bound, printed in the DIAG lines);
   c theta_1 <= 14.6553 (Lemma 'the sliver width'), c theta_k <= Th_k = 2.0043 k^2 + E(k) (Lemma 'node shift', k >= 2).
 Far columns k >= 21: |D_jk| <= w_k Hhat(x_k - 1) (Lemmas 'dipole envelope' and 'far window factor'), w_k = 2 th(1-th) <=
   (4.0087 k^2 + 2E(k))/N (Lemma 'dipole weight', unclamped); cells 21..K1 individually (x_k >= x_k^lo), the tail by the variable
@@ -18,10 +20,10 @@ Inputs: data/conv-K20-u2000-NS64.txt, diagrow1-K20-u2000-NS64.txt, sliver-col-u2
   K0 = 20, den = 2000, NS = 64; the sliver tables with delta = 0.05).
 Usage: python3 layer_left.py den K1 NS [dump.json]    (the note's run: 2000 450 16; the optional json receives the per-entry
   inputs K, s2, c theta used for the tables of Appendix A)
-Prints: the limit cell integral check, one line per row j with the five parts of c r_j, the centring lines CEN/CENMID, |N^-1|, rooms.
+Prints: the limit cell integral check, one DIAG line per row j (diagonal second-order bound), one line per row j with the five parts of c r_j, the centring lines CEN/CENMID, |N^-1|, rooms.
 """
 import sys, os, time, re, math, json
-DUMP = {'K': {}, 'S2L': {}, 'R35': {}, 's2_1': {}, 'xjhi': {}, 'rows': {}}
+DUMP = {'K': {}, 'S2L': {}, 'R35': {}, 's2_1': {}, 'xjhi': {}, 'rows': {}, 'diag': {}}
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'shared', 'lib'))
 from left_setup import setup
 from pin_model import *
@@ -181,6 +183,49 @@ def diag_D(j, lo, hi):
     return max(Phi_ - Qlo, Qhi - Plo) * (1 + 1e-9)
 
 
+def diag_D_ball(j):
+    """Ball-arithmetic version of the diagonal bound (added 2026-12-16): the same node ranges as diag_D, every node bound and
+    sum enclosed in python-flint balls (no relative margin), on [lo, hi] = [a_j, a_j + Th_j/998] (a_1 = 3, hi = 3 + 14.6553/1000).
+    Returns (Delta_j, theta_hi, s_jj) as exact upper ends, s_jj = exp(theta_hi Delta_j) Delta_j >= sup_{[a_j,y_j]} |R_j'|."""
+    def Thb(k):
+        return arb("2.0043") * k * k + arb("4.0386") / (1 - arb("3.01232") / (k * k))
+    def xrb(i):
+        if i == 1:
+            return (arb(3), 3 + arb("14.6553") / 1000)
+        return (arb(i * i), i * i + Thb(i) / cmin)
+    lo, hi = xrb(j)[0], xrb(j)[1]
+    if j == 1:
+        lo = arb(3)
+    P_lo = arb(0); P_hi = arb(0)
+    for i in range(1, j):
+        a, b = xrb(i)
+        assert (lo - b) > 0
+        P_lo += 1 / (hi - a); P_hi += 1 / (lo - b)
+    Q_lo = arb(0); Q_hi = arb(0)
+    for i in range(j + 1, KM + 1):
+        a, b = xrb(i)
+        assert (a - hi) > 0
+        Q_lo += 1 / (b - lo); Q_hi += 1 / (a - hi)
+    for i in range(21, 1001):
+        v = arb(i) - arb("0.01"); q = pi * u0 * v / 2
+        ylo = v * v * (q.sin() / q) ** 2
+        assert (ylo - hi) > 0
+        Q_hi += 1 / (ylo - hi)
+        if i < 500:
+            Q_lo += 1 / (arb("1.002005") * i * i + arb("0.0041") - lo)
+    c8 = arb("0.8105")
+    for i in range(1001, 200000):
+        Q_hi += 1 / (c8 * i * i - hi)
+    Mt = 200000      # sum_{i >= Mt} 1/(c8 i^2 - hi) <= (1/(c8 (Mt - 1))) / (1 - hi/(c8 Mt^2))
+    Q_hi += 1 / (c8 * (Mt - 1)) / (1 - hi / (c8 * Mt * Mt))
+    Q_hi += arb("0.0025")
+    x = (P_hi - Q_lo).upper(); y = (Q_hi - P_lo).upper()
+    D = x if x > y else y
+    th = (hi - lo).upper()
+    s2 = ((th * D).exp() * D).upper()
+    return D, th, s2
+
+
 # ---------- C_Q for column 1 (Appendix C, middle rows): sup_{[3,y1]}|Q| <= C_Q min_{[y1,3.5]}|Q| ----------
 CQ = 2.5825
 
@@ -198,6 +243,12 @@ for j in range(1, KM + 1):
             Ssum = diag_D(j, lo, hi)
             th_hi = xr[j][1] - lo
             s2 = arb(math.exp(th_hi * Ssum) * Ssum * 1.000001)     # sup |R_j'| = sup |R_j| |P - Q|, |R_j| <= exp(theta sup|P-Q|) (R_j(y_j) = 1)
+            Db, thb, s2b = diag_D_ball(j)
+            assert s2 >= s2b, ("diagonal: float value below the ball bound", j)
+            DUMP['diag'][j] = dict(Delta_ball=float(Db.upper()), theta_ball=float(thb.upper()), s_jj_ball=float(s2b.upper()),
+                                   s_jj_used=float(s2.upper()))
+            print("DIAG j=%2d  Delta_j <= %.9f  theta_hi = %.9f  s_jj <= %.9f (ball)  value used %.9f" % (
+                j, float(Db.upper()), float(thb.upper()), float(s2b.upper()), float(s2.upper())), flush=True)
         elif k == 1:
             R35 = abs(CB.Rj(j, CB.tdata(AD(arb("3.5")), 1), AD(arb("3.5"))).v)
             DUMP['R35'][j] = float(R35.upper())

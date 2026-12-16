@@ -1,29 +1,49 @@
 right box u0=1/2000 ok; X<=4.95314; c(1-theta_p) in: 1:[1.996,2.006] 2:[7.973,8.026] 3:[17.902,18.059] 4:[31.733,32.105] 5:[49.395,50.167] 10:[191.323,200.754] 20:[665.162,804.403]
 limit entries: max ball radius 8.11e-58; E' table mirror-K20-u1000-NS64.txt; Ub diag 0.3127 0.1112 0.0545 0.0324 0.0217
 lam_hi = 1.0010017 (t0_p <= lam_hi p^2 for every c >= 1998)
+DIAG m= 1  S_m <= 0.751854884  theta_hi = 0.001004226  s'_mm <= 0.752422773 (ball)  value used 0.752423526
    RB tail weight p=201: W_p=161963.5665023 (limit u->0), at the cap switch 161964.0285763, at s_max 1078.0483020 -> max 161964.0285763
    RB tail weight p=1000: W_p=4008708.0772243 (limit u->0), at the cap switch 4008708.5393198, at s_max 8018.9168372 -> max 4008708.5393198
    RB tail weight p=5000: W_p=100217508.0772010 (limit u->0), at the cap switch 100217508.5392973, at s_max 146816.1262243 -> max 100217508.5392973
 m= 1 K_R<=0.02057  section first 2.4839 second 0.0414 | RB head(21..200) 0.0893 tail 0.0118 (6s)
+DIAG m= 2  S_m <= 0.189872428  theta_hi = 0.004016923  s'_mm <= 0.190017299 (ball)  value used 0.190017490
 m= 2 K_R<=0.08229  section first 7.5242 second 0.1699 | RB head(21..200) 0.3580 tail 0.0473 (10s)
-m= 3 K_R<=0.18517  section first 13.7637 second 0.3995 | RB head(21..200) 0.8091 tail 0.1065 (14s)
-m= 4 K_R<=0.32919  section first 20.7917 second 0.7490 | RB head(21..200) 1.4475 tail 0.1893 (17s)
-m= 5 K_R<=0.51437  section first 28.4424 second 1.2385 | RB head(21..200) 2.2806 tail 0.2959 (20s)
-m= 6 K_R<=0.74072  section first 36.6378 second 1.8888 | RB head(21..200) 3.3182 tail 0.4261 (23s)
-m= 7 K_R<=1.00824  section first 45.3386 second 2.7201 | RB head(21..200) 4.5735 tail 0.5801 (32s)
-m= 8 K_R<=1.31694  section first 54.5219 second 3.7510 | RB head(21..200) 6.0635 tail 0.7577 (39s)
-m= 9 K_R<=1.66684  section first 64.1701 second 4.9977 | RB head(21..200) 7.8103 tail 0.9592 (42s)
-m=10 K_R<=2.05794  section first 74.2619 second 6.4730 | RB head(21..200) 9.8425 tail 1.1844 (46s)
-m=11 K_R<=2.49025  section first 84.7637 second 8.1842 | RB head(21..200) 12.1978 tail 1.4335 (49s)
-m=12 K_R<=2.96381  section first 95.6204 second 10.1313 | RB head(21..200) 14.9263 tail 1.7063 (53s)
-m=13 K_R<=3.47861  section first 106.7411 second 12.3036 | RB head(21..200) 18.0972 tail 2.0031 (55s)
-m=14 K_R<=4.03467  section first 117.9770 second 14.6737 | RB head(21..200) 21.8083 tail 2.3238 (58s)
-m=15 K_R<=4.63203  section first 129.0830 second 17.1883 | RB head(21..200) 26.2046 tail 2.6684 (64s)
-m=16 K_R<=5.27069  section first 139.6429 second 19.7498 | RB head(21..200) 31.5160 tail 3.0371 (71s)
-m=17 K_R<=5.95068  section first 148.9067 second 22.1761 | RB head(21..200) 38.1388 tail 3.4297 (83s)
-m=18 K_R<=6.67203  section first 155.3674 second 24.0999 | RB head(21..200) 46.8570 tail 3.8465 (88s)
-m=19 K_R<=7.43475  section first 155.3106 second 24.6279 | RB head(21..200) 59.6161 tail 4.2874 (92s)
-m=20 K_R<=8.23888  section first 134.2333 second 20.3806 | RB head(21..200) 84.3050 tail 4.7526 (98s)
+DIAG m= 3  S_m <= 0.085801973  theta_hi = 0.009038311  s'_mm <= 0.085868538 (ball)  value used 0.085868624
+m= 3 K_R<=0.18517  section first 13.7637 second 0.3995 | RB head(21..200) 0.8091 tail 0.1065 (17s)
+DIAG m= 4  S_m <= 0.049377766  theta_hi = 0.016068730  s'_mm <= 0.049416960 (ball)  value used 0.049417009
+m= 4 K_R<=0.32919  section first 20.7917 second 0.7490 | RB head(21..200) 1.4475 tail 0.1893 (24s)
+DIAG m= 5  S_m <= 0.032519080  theta_hi = 0.025108663  s'_mm <= 0.032545643 (ball)  value used 0.032545676
+m= 5 K_R<=0.51437  section first 28.4424 second 1.2385 | RB head(21..200) 2.2806 tail 0.2959 (30s)
+DIAG m= 6  S_m <= 0.023361858  theta_hi = 0.036158732  s'_mm <= 0.023381601 (ball)  value used 0.023381624
+m= 6 K_R<=0.74072  section first 36.6378 second 1.8888 | RB head(21..200) 3.3182 tail 0.4261 (35s)
+DIAG m= 7  S_m <= 0.017840993  theta_hi = 0.049219698  s'_mm <= 0.017856667 (ball)  value used 0.017856685
+m= 7 K_R<=1.00824  section first 45.3386 second 2.7201 | RB head(21..200) 4.5735 tail 0.5801 (41s)
+DIAG m= 8  S_m <= 0.014258474  theta_hi = 0.064292459  s'_mm <= 0.014271551 (ball)  value used 0.014271565
+m= 8 K_R<=1.31694  section first 54.5219 second 3.7510 | RB head(21..200) 6.0635 tail 0.7577 (46s)
+DIAG m= 9  S_m <= 0.011803147  theta_hi = 0.081378054  s'_mm <= 0.011814490 (ball)  value used 0.011814502
+m= 9 K_R<=1.66684  section first 64.1701 second 4.9977 | RB head(21..200) 7.8103 tail 0.9592 (52s)
+DIAG m=10  S_m <= 0.010047836  theta_hi = 0.100477660  s'_mm <= 0.010057985 (ball)  value used 0.010057995
+m=10 K_R<=2.05794  section first 74.2619 second 6.4730 | RB head(21..200) 9.8425 tail 1.1844 (57s)
+DIAG m=11  S_m <= 0.008750253  theta_hi = 0.121592596  s'_mm <= 0.008759568 (ball)  value used 0.008759577
+m=11 K_R<=2.49025  section first 84.7637 second 8.1842 | RB head(21..200) 12.1978 tail 1.4335 (61s)
+DIAG m=12  S_m <= 0.007764734  theta_hi = 0.144724319  s'_mm <= 0.007773464 (ball)  value used 0.007773472
+m=12 K_R<=2.96381  section first 95.6204 second 10.1313 | RB head(21..200) 14.9263 tail 1.7063 (65s)
+DIAG m=13  S_m <= 0.006999532  theta_hi = 0.169874430  s'_mm <= 0.007007859 (ball)  value used 0.007007867
+m=13 K_R<=3.47861  section first 106.7411 second 12.3036 | RB head(21..200) 18.0972 tail 2.0031 (69s)
+DIAG m=14  S_m <= 0.006394692  theta_hi = 0.197044668  s'_mm <= 0.006402755 (ball)  value used 0.006402761
+m=14 K_R<=4.03467  section first 117.9770 second 14.6737 | RB head(21..200) 21.8083 tail 2.3238 (74s)
+DIAG m=15  S_m <= 0.005909983  theta_hi = 0.226236918  s'_mm <= 0.005917890 (ball)  value used 0.005917896
+m=15 K_R<=4.63203  section first 129.0830 second 17.1883 | RB head(21..200) 26.2046 tail 2.6684 (79s)
+DIAG m=16  S_m <= 0.005518172  theta_hi = 0.257453205  s'_mm <= 0.005526017 (ball)  value used 0.005526022
+m=16 K_R<=5.27069  section first 139.6429 second 19.7498 | RB head(21..200) 31.5160 tail 3.0371 (84s)
+DIAG m=17  S_m <= 0.005201655  theta_hi = 0.290695700  s'_mm <= 0.005209526 (ball)  value used 0.005209532
+m=17 K_R<=5.95068  section first 148.9067 second 22.1761 | RB head(21..200) 38.1388 tail 3.4297 (88s)
+DIAG m=18  S_m <= 0.004952664  theta_hi = 0.325966717  s'_mm <= 0.004960666 (ball)  value used 0.004960671
+m=18 K_R<=6.67203  section first 155.3674 second 24.0999 | RB head(21..200) 46.8570 tail 3.8465 (92s)
+DIAG m=19  S_m <= 0.004784815  theta_hi = 0.363268715  s'_mm <= 0.004793139 (ball)  value used 0.004793144
+m=19 K_R<=7.43475  section first 155.3106 second 24.6279 | RB head(21..200) 59.6161 tail 4.2874 (96s)
+DIAG m=20  S_m <= 0.004858730  theta_hi = 0.402604302  s'_mm <= 0.004868244 (ball)  value used 0.004868249
+m=20 K_R<=8.23888  section first 134.2333 second 20.3806 | RB head(21..200) 84.3050 tail 4.7526 (100s)
 RA column sum G21 = 0.049434
 m= 1  c r_m <= 2.6347  [section first-order 2.4839, second-order 0.0414; RB head 0.0893, RB tail 0.0118; left cols 2..20 0.0082, sliver 1.59e-04, RA 0.0000]  c r_m / m = 2.635
       largest section terms (p, 2 Th'_p Ub'_mp, Th'_p^2 s2'/cmin): (1, 1.255, 0.002); (2, 0.474, 0.003); (3, 0.219, 0.002); (4, 0.127, 0.002)
@@ -65,7 +85,7 @@ m=19  c r_m <= 246.8575  [section first-order 155.3106, second-order 24.6279; RB
       largest section terms (p, 2 Th'_p Ub'_mp, Th'_p^2 s2'/cmin): (20, 34.327, 7.600); (18, 33.789, 6.479); (17, 16.323, 2.953); (16, 10.649, 1.789)
 m=20  c r_m <= 247.0130  [section first-order 134.2333, second-order 20.3806; RB head 84.3050, RB tail 4.7526; left cols 2..20 3.2656, sliver 6.35e-02, RA 0.0125]  c r_m / m = 12.351
       largest section terms (p, 2 Th'_p Ub'_mp, Th'_p^2 s2'/cmin): (19, 37.224, 7.599); (18, 17.938, 3.478); (17, 11.675, 2.119); (20, 11.295, 1.577)
-max_m c r_m = 247.0130 ; max_m c r_m / m = 12.9925 ; max_m c r_m / m^1.5 = 3.0683 (146s)
+max_m c r_m = 247.0130 ; max_m c r_m / m = 12.9925 ; max_m c r_m / m^1.5 = 3.0683 (132s)
 CRR 1 2.634703 1.995790
 CRR 2 8.132791 7.973245
 CRR 3 15.153857 17.902306
